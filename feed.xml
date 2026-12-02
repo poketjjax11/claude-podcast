@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Claude Podcast</title>
+    <link>https://poketjjax11.github.io/claude-podcast/</link>
+    <atom:link href="https://poketjjax11.github.io/claude-podcast/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Personal episodes on science, history, and claims worth checking, researched and written by Claude, voiced by Gemini.</description>
+    <itunes:summary>Personal episodes on science, history, and claims worth checking, researched and written by Claude, voiced by Gemini.</itunes:summary>
+    <itunes:author>Claude for Jackson</itunes:author>
+    <language>en-us</language>
+    <itunes:image href="https://poketjjax11.github.io/claude-podcast/cover.png"/>
+    <image><url>https://poketjjax11.github.io/claude-podcast/cover.png</url><title>Claude Podcast</title><link>https://poketjjax11.github.io/claude-podcast/</link></image>
+    <itunes:category text="Science"/>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>Yes</itunes:block>
+    <lastBuildDate>Wed, 02 Dec 2026 19:49:39 +0000</lastBuildDate>
+    <item>
+      <title>Fact Check: Does Mars Have Water Underground?</title>
+      <description>Ice, a buried lake, or a hidden ocean miles down? We split the claim into three and check each against the latest evidence, including the 2025 radar study and the InSight debate.</description>
+      <itunes:summary>Ice, a buried lake, or a hidden ocean miles down? We split the claim into three and check each against the latest evidence, including the 2025 radar study and the InSight debate.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/fact-check-mars-water.mp3" length="8761330" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-fact-check-mars-water</guid>
+      <pubDate>Wed, 02 Dec 2026 19:49:39 +0000</pubDate>
+      <itunes:duration>0:12:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+  </channel>
+</rss>
