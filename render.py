@@ -131,7 +131,7 @@ def synth(key, chunk, voice_ids):
              "annotations": [dict({"type": "speech_metadata", "speaker": spk}, **({"style": style} if style else {}))]}
             for spk, style, text in chunk]}],
         "response_format": {"type": "audio"},
-        "generation_config": {"speech_config": {"mode": "conversational", "speakers": [
+        "generation_config": {"speech_config": {"speakers": [
             {"speaker": s, "voice": v} for s, v in voice_ids.items()]}},
     }
     delay = 20
