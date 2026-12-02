@@ -57,13 +57,7 @@ def chunks(turns):
     return out
 
 
-def speech_config(types, voices, mode):
-    def vc(name):
-        if mode == "prebuilt":
-            return types.VoiceConfig(prebuilt_voice_config=types.PrebuiltVoiceConfig(voice_name=name))
-        return types.VoiceConfig(voice=name)
-    return types.SpeechConfig(multi_speaker_voice_config=types.MultiSpeakerVoiceConfig(
-        speaker_voice_configs=[types.SpeakerVoiceConfig(speaker=s, voice_config=vc(v)) for s, v in voices.items()]))
+API = "https://generativelanguage.googleapis.com/v1beta"
 
 
 def to_wav_bytes(data, mime):
@@ -79,51 +73,96 @@ def to_wav_bytes(data, mime):
 def list_voices(key):
     try:
         import requests
-        r = requests.get("https://generativelanguage.googleapis.com/v1beta/voices", params={"key": key}, timeout=30)
+        r = requests.get(f"{API}/voices", params={"key": key}, timeout=30)
         return r.text[:4000]
     except Exception as e:
         return f"(could not list voices: {e})"
 
 
-def synth(client, types, chunk, voices, mode):
-    parts = [types.Part(text=text, speech_metadata=types.SpeechMetadata(speaker=spk, style=style or None))
-             for spk, style, text in chunk]
-    cfg = types.GenerateContentConfig(response_modalities=["AUDIO"], speech_config=speech_config(types, voices, mode))
+def resolve_voices(key, wanted):
+    """Map display names like 'Veda' to Gemini voice ids using the voice list."""
+    import requests
+    found, token = {}, None
+    for _ in range(30):
+        params = {"key": key, "pageSize": 500}
+        if token:
+            params["pageToken"] = token
+        r = requests.get(f"{API}/voices", params=params, timeout=60)
+        r.raise_for_status()
+        j = r.json()
+        for v in j.get("voices", []):
+            for k in (v.get("id", ""), v.get("display_name", ""), v.get("displayName", "")):
+                if k:
+                    found.setdefault(k.lower(), v.get("id"))
+        token = j.get("next_page_token") or j.get("nextPageToken")
+        if not token:
+            break
+    out = {}
+    for spk, name in wanted.items():
+        vid = found.get(name.lower())
+        if not vid:
+            raise ValueError(f"voice '{name}' not found in Gemini voice list ({len(found)} names checked)")
+        out[spk] = vid
+    return out
+
+
+def find_audio(obj):
+    """Return the base64 data of the last audio block in an interactions response."""
+    hits = []
+    def walk(o):
+        if isinstance(o, dict):
+            if o.get("type") == "audio" and isinstance(o.get("data"), str):
+                hits.append(o["data"])
+            for v in o.values():
+                walk(v)
+        elif isinstance(o, list):
+            for v in o:
+                walk(v)
+    walk(obj)
+    return hits[-1] if hits else None
+
+
+def synth(key, chunk, voice_ids):
+    import base64, requests
+    body = {
+        "model": MODEL,
+        "input": [{"type": "user_input", "content": [
+            {"type": "text", "text": text,
+             "annotations": [dict({"type": "speech_metadata", "speaker": spk}, **({"style": style} if style else {}))]}
+            for spk, style, text in chunk]}],
+        "response_format": {"type": "audio"},
+        "generation_config": {"speech_config": {"mode": "conversational", "speakers": [
+            {"speaker": s, "voice": v} for s, v in voice_ids.items()]}},
+    }
     delay = 20
     for attempt in range(6):
-        try:
-            resp = client.models.generate_content(model=MODEL, contents=[types.Content(role="user", parts=parts)], config=cfg)
-            audio = [p.inline_data for c in (resp.candidates or []) for p in (c.content.parts if c.content else [])
-                     if getattr(p, "inline_data", None) and p.inline_data.data]
-            if not audio:
-                raise RuntimeError(f"no audio in response: {str(resp)[:800]}")
-            return [to_wav_bytes(a.data, a.mime_type) for a in audio]
-        except Exception as e:
-            msg = str(e)
-            transient = any(s in msg for s in ("429", "RESOURCE_EXHAUSTED", "500", "503", "UNAVAILABLE", "DEADLINE"))
-            if not transient or attempt == 5:
-                raise
-            print(f"  transient error, retrying in {delay}s: {msg[:200]}", flush=True)
-            time.sleep(delay); delay = min(delay * 2, 120)
+        r = requests.post(f"{API}/interactions", json=body, timeout=600,
+                          headers={"x-goog-api-key": key, "Content-Type": "application/json"})
+        if r.status_code == 200:
+            data = find_audio(r.json())
+            if data:
+                return [to_wav_bytes(base64.b64decode(data), "audio/wav")]
+            err = f"no audio in response: {r.text[:1500]}"
+        else:
+            err = f"HTTP {r.status_code}: {r.text[:3000]}"
+        transient = r.status_code in (429, 500, 502, 503, 504) or (r.status_code == 200)
+        if not transient or attempt == 5:
+            raise RuntimeError(err)
+        print(f"  transient error, retrying in {delay}s: {err[:200]}", flush=True)
+        time.sleep(delay); delay = min(delay * 2, 120)
 
 
-def render(path, client, types, key):
+def render(path, key):
     slug = path.stem
     meta, turns = parse(path)
     voices = {"Host": meta.get("host", DEFAULT_VOICES["Host"]), "Guest": meta.get("guest", DEFAULT_VOICES["Guest"])}
     groups = chunks(turns)
     print(f"{slug}: {len(turns)} turns, {sum(len(t[2].split()) for t in turns)} words, {len(groups)} request(s), voices {voices}", flush=True)
-    wavs, mode = [], "prebuilt"
+    voice_ids = resolve_voices(key, voices)
+    print(f"  voice ids: {voice_ids}", flush=True)
+    wavs = []
     for i, g in enumerate(groups, 1):
-        try:
-            wavs += synth(client, types, g, voices, mode)
-        except Exception as e:
-            if i == 1 and mode == "prebuilt" and "voice" in str(e).lower():
-                print("  retrying with voice IDs instead of prebuilt names", flush=True)
-                mode = "voice"
-                wavs += synth(client, types, g, voices, mode)
-            else:
-                raise
+        wavs += synth(key, g, voice_ids)
         print(f"  part {i}/{len(groups)} done", flush=True)
     with tempfile.TemporaryDirectory() as td:
         lst = Path(td) / "list.txt"
@@ -158,19 +197,16 @@ def main():
         for p in todo:
             (AUDIO / f"{p.stem}.error.txt").write_text("GEMINI_API_KEY secret is missing. Add it under Settings > Secrets and variables > Actions.\n")
         sys.exit(1)
-    from google import genai
-    from google.genai import types
-    client = genai.Client(api_key=key)
     failed = False
     for p in todo:
         try:
-            render(p, client, types, key)
+            render(p, key)
         except Exception:
             failed = True
             tb = traceback.format_exc()
             print(tb, flush=True)
             note = tb[-6000:]
-            if "voice" in tb.lower():
+            if "voice" in tb.lower() and "not found" in tb.lower():
                 note += "\n\nAvailable voices (first part of list):\n" + list_voices(key)
             (AUDIO / f"{p.stem}.error.txt").write_text(note)
     sys.exit(1 if failed else 0)

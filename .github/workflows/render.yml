@@ -32,7 +32,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
-          pip install -q google-genai==3.6.1 requests
+          pip install -q requests
 
       - name: Render audio
         env:
