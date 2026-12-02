@@ -259,7 +259,11 @@ def write_status(note):
 def main():
     key = os.environ.get("GEMINI_API_KEY")
     AUDIO.mkdir(exist_ok=True)
-    forced = {a.strip() for a in sys.argv[1:] if a.strip()}
+    if "--status-only" in sys.argv:
+        note_file = ROOT / ".run-note"
+        write_status(note_file.read_text(encoding="utf-8") if note_file.exists() else "Nothing was waiting.")
+        return
+    forced = {a.strip() for a in sys.argv[1:] if a.strip() and not a.startswith("--")}
     todo = sorted((p for p in EPISODES.glob("*.txt")
                    if p.stem in forced or (not (AUDIO / f"{p.stem}.mp3").exists()
                                            and not (AUDIO / f"{p.stem}.error.txt").exists())),
@@ -292,7 +296,9 @@ def main():
             (AUDIO / f"{p.stem}.error.txt").write_text(msg)
     summary = (f"Rendered {len(rendered)} episode(s) using {STATS['requests']} request(s)"
                + (f" and {STATS['cached_chunks']} cached part(s)" if STATS["cached_chunks"] else "") + ".")
-    write_status(f"{summary} {note}".strip())
+    full = f"{summary} {note}".strip()
+    (ROOT / ".run-note").write_text(full, encoding="utf-8")
+    write_status(full)
     sys.exit(1 if failed else 0)
 
 

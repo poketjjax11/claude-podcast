@@ -32,6 +32,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main          # latest main, not the commit that triggered the run
           fetch-depth: 0
 
       - name: Check the queue
@@ -82,19 +83,21 @@ jobs:
           path: .render-cache
           key: render-cache-${{ github.run_id }}
 
-      - name: Build podcast feed and queue status
-        if: always() && (steps.queue.outputs.waiting != '0' || github.event_name == 'push')
-        run: |
-          python build_feed.py
-          [ -f queue.md ] || python render.py --status-if-idle
-
       - name: Commit audio, feed, queue status, and any error notes
         if: always() && (steps.queue.outputs.waiting != '0' || github.event_name == 'push')
         run: |
           git config user.name "podcast-bot"
           git config user.email "podcast-bot@users.noreply.github.com"
-          git add audio feed.xml queue.md 2>/dev/null || true
+          # Bring in anything pushed while this run was rendering, then
+          # rebuild the generated files on top of it so they never conflict.
+          git add audio
+          git stash push --quiet --include-untracked -- audio || true
+          git checkout -- feed.xml queue.md 2>/dev/null || true
+          git pull --rebase --quiet origin main
+          git stash pop --quiet || true
+          python build_feed.py
+          python render.py --status-only
+          git add audio feed.xml queue.md
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Render audio [skip ci]"
-          git pull --rebase
-          git push
+          git push origin HEAD:main
