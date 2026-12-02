@@ -1,0 +1,66 @@
+# title: Lost Worlds: The Indus Script, the Writing Nobody Can Read
+# description: A civilization bigger than Egypt left thousands of inscriptions, and after a century nobody can read them. Why the Indus script is so hard, the fight over whether it's even writing, and the million-dollar prize waiting for whoever cracks it.
+# host: Veda
+# guest: Rami
+Host [warm, storytelling]: Picture a little square of carved stone, about an inch on each side. In the middle, there's an animal, often a bull-like creature with a single horn. And across the top, a short row of symbols. Maybe five of them. Fish shapes, jars, stick figures, little marks like letters.
+Guest [curious]: Okay, I'm picturing it.
+Host [building suspense]: Thousands of these have been found. They're more than four thousand years old. And after a hundred years of trying, nobody on Earth can read a single one of them with any confidence.
+Guest [intrigued]: Not one?
+Host [warm]: Not one. Welcome to Lost Worlds. Today, the Indus script. The writing system of one of the largest civilizations of the ancient world, and one of the great unsolved puzzles in archaeology.
+Guest [leading]: Let's start with the civilization. Who are we talking about?
+Host [clear, explaining]: The Indus Valley Civilization, sometimes called the Harappan Civilization. It flourished in what's now Pakistan and northwest India, and its peak ran from roughly twenty six hundred to nineteen hundred B C. That's the same era as the pyramids of Egypt and the city-states of Mesopotamia.
+Guest [surprised]: Huh. I feel like nobody talks about this one.
+Host [emphatic]: And it's arguably the most underrated of the three. At its height, the Indus world spread over something like a million square kilometers. That's around four hundred thousand square miles, bigger than Egypt or Mesopotamia. And its cities were astonishingly well planned. Places like Harappa and moh-HEN-joh DAH-roh had streets laid out on grids, covered drains running under them, houses with private bathrooms, and a huge public pool archaeologists call the Great Bath.
+Guest [impressed]: Covered drains, four and a half thousand years ago.
+Host [engaged]: Better drainage than a lot of cities had for thousands of years afterward. They also standardized things. Bricks were made in consistent proportions across hundreds of miles. They used carefully graded stone weights. This was an organized society.
+Guest [curious]: And yet we can't read their writing. So what do we actually have to work with?
+Host [explaining]: More than four thousand inscribed objects. Mostly those stamp seals and the impressions they left in clay, plus marks scratched on pottery, small tablets, copper plates, bangles, and tools. Scholars count somewhere around four hundred basic signs, though estimates run higher if you count every variant. And it was mostly written right to left.
+Guest [quick]: How do we know it's right to left?
+Host [pleased]: Ha, great question. Because on a lot of inscriptions, the signs on the left end get squished together, like someone running out of room at the end of a line. |Oh.| You only run out of room at the end, so the end is on the left.
+Guest [laughing]: <laugh> That's the same thing that happens on every birthday card I write.
+Host [amused]: <chuckles> Exactly. Humans haven't changed. Now here's the first big problem. The inscriptions are tiny. The average is about five signs. The longest known is only around twenty six.
+Guest [realizing]: Oh, that's rough. Five signs is barely a name.
+Host [confident]: Right, and that's part of why it's so hard. Let's talk about how other lost scripts were cracked, because it shows what's missing here. Egyptian hieroglyphs fell because of the Rosetta Stone, which had the same text in hieroglyphs and in Greek, a language scholars could already read. That's called a bilingual. The Indus script has no bilingual. Not one.
+Guest [probing]: But you said these people were contemporaries of Mesopotamia. Didn't they trade with each other?
+Host [enthusiastic]: They did, and this is one of my favorite details. Mesopotamian texts talk about a faraway land called Meluhha, which sent them things like carnelian beads and exotic goods. Most scholars think Meluhha was the Indus region. And there's even an ancient Mesopotamian seal belonging to a man named Shu-ilishu, whose title was interpreter of the Meluhhan language.
+Guest [excited]: Wait. So somebody back then could actually translate it?
+Host [wistful]: Somebody could speak it, at least. There was a professional translator, four thousand years ago, who knew this language. But he didn't leave us a phrasebook. So the second big problem is that we don't even know what language the script records.
+Guest [curious]: What are the candidates?
+Host [measured]: The most prominent theory, championed for decades by the Finnish scholar Asko Parpola, who's widely regarded as the leading authority on the script, is that it records an early form of a Dravidian language. That's the family that includes Tamil and other languages of southern India today. Another camp argues for an early Indo-Aryan language, related to Sanskrit. And some think it was a language that has no living descendants at all.
+Guest [wary]: That sounds like it could get political.
+Host [candid]: It gets very political. The question of who the Indus people were connects to modern debates about identity and history in South Asia. Different decipherment claims tend to line up with different modern loyalties, which makes it even harder to judge them calmly.
+Guest [skeptical]: Okay, but you said earlier there's a fight over whether it's even writing. How is that a question? There are symbols in rows.
+Host [dramatic]: Right, and this is the most interesting fight in the whole story. In two thousand four, three scholars, Steve Farmer, Richard Sproat, and the Harvard Sanskrit scholar Michael Witzel, published a paper with a very blunt title. It called the idea of the Indus script a myth, and said the Harappans weren't a literate civilization at all.
+Guest [surprised]: <gasp> Whoa. So what did they think the symbols were?
+Host [explaining]: Something more like a system of emblems. Think of road signs, heraldry, religious symbols, or brand logos. Signs that carry meaning, but don't record spoken sentences. Their arguments were that the texts are too short, some signs repeat in odd ways, and we haven't found long manuscripts or writing equipment.
+Guest [thinking]: Okay, that's actually kind of convincing. Who pushed back?
+Host [lively]: Plenty of people. Parpola wrote point-by-point rebuttals. And then in two thousand nine, a team led by Rajesh Rao, a computer scientist at the University of Washington, published a paper in the journal Science. They measured something called conditional entropy, which is basically how predictable the next sign is, given the one before it.
+Guest [curious]: Okay, explain that like I'm not a mathematician.
+Host [analogy, playful]: Sure. Imagine three kinds of sequences. One is totally rigid, like counting, one, two, three, four. The next item is completely predictable. Another is totally random, like rolling dice. The next item tells you nothing. Real languages sit in between. There are patterns and rules, but you still have choices. Rao's team found that the Indus signs land right in that in-between zone, close to real languages, and far from both the rigid and the random examples.
+Guest [satisfied]: So, case closed. It's writing.
+Host [knowing, wry]: <chuckles> Not so fast. Sproat fired back that plenty of non-linguistic symbol systems could land in that same middle zone too. The two sides went back and forth in academic journals for years. And this past August, an independent researcher named Nikhil Raghavendra published a paper that pretty much tested that exact objection.
+Guest [eager]: What did he do?
+Host [explaining]: He built an artificial symbol system on purpose. It's a set of emblems with clear administrative meanings, but no sounds attached, so by design it's not language. And when he ran the same statistical tests on it, it came out looking very Indus-like. His conclusion was that these measures detect organization, but they aren't specific to language.
+Guest [connecting dots]: So the math can tell you the symbols have structure, but not whether that structure is speech.
+Host [confident]: Exactly. Which, honestly, is an important result. It means statistics alone probably can't settle this, in either direction.
+Guest [curious]: So if they aren't sentences, what were the seals for?
+Host [measured]: There are good clues from where they're found. Seals show up in workshops, in trade contexts, and identical inscriptions turn up in cities far apart. A twenty twenty three study by the researcher Bahata Ansumali Mukhopadhyay argued the seals were mostly administrative, used for things like taxation, trade and craft licensing, and controlling who could access goods. Think of them less like letters and more like official stamps, permits, or barcodes.
+Guest [wry]: So the oldest mystery script in South Asia might be paperwork.
+Host [laughing]: <laugh> It might be. A lot of the world's earliest writing is accounting. Which wouldn't make it less impressive, just less romantic.
+Guest [curious]: Is there anything longer? Anything that isn't a tiny seal?
+Host [vivid]: There's one tantalizing find. At a city called doh-lah-VEE-rah, in western India, archaeologists found what looks like a giant signboard near one of the city gates. Ten large signs, each more than a foot tall, originally set into a wooden board that has since rotted away. Imagine a big sign over the entrance to a city, maybe its name, maybe a ruler's title, and we can't read a word of it.
+Guest [quietly]: That's honestly kind of haunting.
+Host [warm]: It is. A message meant for everyone who walked through that gate, and now it's meant for no one.
+Guest [curious]: So where do things stand now? Is anyone close?
+Host [candid]: There's been a lot of energy lately. In January twenty twenty five, the chief minister of the Indian state of Tamil Nadu, M K Stalin, announced a prize of one million dollars for anyone who deciphers the script to the satisfaction of experts. He made the announcement at a centenary event, since the civilization's discovery was first announced in nineteen twenty four.
+Guest [impressed]: A million dollars. That's real motivation.
+Host [measured]: It is. The announcement came alongside a study from the state's archaeology department, which compared Indus signs with graffiti marks on pottery dug up in Tamil Nadu, far to the south, and claimed that a majority of the Indus signs have parallels there. That's intriguing, but researchers urge caution. Simple scratched marks can look alike without being related.
+Guest [probing]: And what about A I? This feels like exactly the kind of thing a computer should be good at.
+Host [balanced]: People are definitely trying. There are machine-learning studies comparing sign patterns, and in twenty twenty four, a researcher who goes by Yajnadevam posted a cryptography-style decipherment claiming to read hundreds of inscriptions as Sanskrit. It got a lot of attention, but it isn't peer reviewed, and most scholars aren't persuaded. Honestly, the history of this script is full of confident decipherments that didn't hold up.
+Guest [skeptical]: So realistically, will we ever read it?
+Host [thoughtful]: The experts are split. Rajesh Rao told Live Science he's not optimistic about a full decipherment, but thinks partial wins are possible, like reconstructing their number system. Others think computers will eventually crack it with careful research. Almost everyone agrees on what would change everything. Longer texts, or a bilingual.
+Guest [hopeful]: And those could still be out there.
+Host [warm]: They could. Many Indus sites have never been fully excavated. And Mesopotamian texts suggest Meluhhan traders spent time there. So somewhere in an unexcavated mound in Iraq, there might be a tablet with the same words in two scripts. It only takes one.
+Guest [thoughtful, wrapping up]: Okay, so if I put it together. A huge, sophisticated civilization left thousands of inscriptions. But they're tiny, there's no Rosetta Stone, and nobody's sure what language they record, or even if they record language at all. The statistics can't settle it, and the seals might be closer to permits than poetry. And there's a million-dollar prize waiting if anyone figures it out.
+Host [warm, wrapping up]: That's it. And here's what gets me. We can read the tax records of ancient Babylon and the love poems of ancient Egypt. But from the people who built the best-planned cities of the Bronze Age, we have thousands of messages and not a single sentence. Somewhere in those five little signs is a voice we haven't heard in four thousand years. And there's still a real chance that someone, maybe soon, will finally hear it.
+Guest [warm]: Thanks for listening to Lost Worlds.
