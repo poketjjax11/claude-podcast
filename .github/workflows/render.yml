@@ -56,10 +56,16 @@ jobs:
 
       - name: Install tools
         if: steps.queue.outputs.waiting != '0' || github.event_name == 'push'
+        timeout-minutes: 10
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
           pip install -q requests
+          if command -v ffmpeg >/dev/null && command -v ffprobe >/dev/null; then exit 0; fi
+          # Ubuntu's package mirrors occasionally hang; give apt a few minutes,
+          # then fall back to a prebuilt ffmpeg from PyPI/GitHub.
+          if sudo timeout 180 apt-get update -qq && sudo timeout 180 apt-get install -y -qq ffmpeg; then exit 0; fi
+          echo "apt was slow or failed; using static ffmpeg instead"
+          pip install -q static-ffmpeg
+          python -c "import os, static_ffmpeg.run as r; f, p = r.get_or_fetch_platform_executables_else_raise(); print(os.path.dirname(f))" >> "$GITHUB_PATH"
 
       - name: Restore finished parts from earlier runs
         if: steps.queue.outputs.waiting != '0'
