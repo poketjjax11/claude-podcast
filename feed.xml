@@ -13,7 +13,17 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 02 Dec 2026 19:49:39 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 19:55:32 +0000</lastBuildDate>
+    <item>
+      <title>Lost Worlds: Derinkuyu, the City Beneath Cappadocia</title>
+      <description>In 1963 a homeowner in central Turkey knocked through a wall and found a city carved nearly 300 feet into the rock. Who dug Derinkuyu, how thousands survived down there, and which famous claims about it don't hold up.</description>
+      <itunes:summary>In 1963 a homeowner in central Turkey knocked through a wall and found a city carved nearly 300 feet into the rock. Who dug Derinkuyu, how thousands survived down there, and which famous claims about it don't hold up.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/lost-civ-derinkuyu.mp3" length="8355707" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-lost-civ-derinkuyu</guid>
+      <pubDate>Wed, 02 Dec 2026 19:55:32 +0000</pubDate>
+      <itunes:duration>0:11:36</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Fact Check: Does Mars Have Water Underground?</title>
       <description>Ice, a buried lake, or a hidden ocean miles down? We split the claim into three and check each against the latest evidence, including the 2025 radar study and the InSight debate.</description>
