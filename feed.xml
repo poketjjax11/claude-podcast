@@ -13,7 +13,17 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 02 Dec 2026 21:49:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 22:17:47 +0000</lastBuildDate>
+    <item>
+      <title>Lost Worlds: The Indus Script, the Writing Nobody Can Read</title>
+      <description>A civilization bigger than Egypt left thousands of inscriptions, and after a century nobody can read them. Why the Indus script is so hard, the fight over whether it's even writing, and the million-dollar prize waiting for whoever cracks it.</description>
+      <itunes:summary>A civilization bigger than Egypt left thousands of inscriptions, and after a century nobody can read them. Why the Indus script is so hard, the fight over whether it's even writing, and the million-dollar prize waiting for whoever cracks it.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/lost-civ-indus-script.mp3" length="8435962" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-lost-civ-indus-script</guid>
+      <pubDate>Wed, 02 Dec 2026 22:17:45 +0000</pubDate>
+      <itunes:duration>0:11:43</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lost Worlds: The Natufians, the First People to Stay Put</title>
       <description>Fifteen thousand years ago, hunter-gatherers in the Levant built the first villages, baked bread, maybe brewed beer, and buried a shaman with fifty tortoise shells, all before farming existed. Including this year's discovery of children's fingerprints in their clay.</description>
