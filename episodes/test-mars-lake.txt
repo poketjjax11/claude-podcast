@@ -1,0 +1,11 @@
+# title: Test: The Mars Lake That Wasn't
+# host: Veda
+# guest: Rami
+Host [curious, building suspense]: Okay. Which brings us to <short pause> the famous lake.
+Guest [warm, storytelling]: The famous lake. So, in twenty eighteen, an Italian team working with a radar on the European orbiter, Mars Express, announced something remarkable. |Mm-hmm.| Under about a mile of ice near the south pole, their radar picked up this unusually bright reflection, roughly twelve miles across. And on Earth? A bright signal like that, under an ice sheet, is a classic sign of liquid water.
+Host [excited, remembering]: Oh, I remember this one. That was everywhere.
+Guest [enthusiastic]: It was everywhere! And the idea was, the water would have to be really salty. A brine. Because salt lowers the freezing point.
+Host [curious, leading]: Right, okay. So <short pause> what went wrong?
+Guest [dry, deadpan]: Science happened, basically.
+Host [amused]: <chuckles> Fair.
+Guest [matter-of-fact, wry]: Other researchers started poking at it, which is exactly what's supposed to happen with a big claim. One team looked across the whole south polar region and found dozens of these bright spots, |Hm.| many of them in places way too cold for liquid water. If you need a special explanation for every single one <short pause> maybe the original explanation is wrong.
