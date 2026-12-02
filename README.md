@@ -8,6 +8,8 @@ Personal podcast episodes: Claude writes the scripts, GitHub Actions turns them 
 2. The **Render episodes** workflow sends it to Gemini TTS and saves `audio/<slug>.mp3`.
 3. If something fails, the workflow saves `audio/<slug>.error.txt` with the reason instead.
 
+The workflow also rebuilds `feed.xml`, served by GitHub Pages at https://poketjjax11.github.io/claude-podcast/feed.xml (episodes whose slug starts with `test-` are left out).
+
 Episodes that already have an MP3 are skipped. To re-render one, delete its MP3, or run the workflow manually from the Actions tab with the slug.
 
 ## Setup (one time)

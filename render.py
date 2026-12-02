@@ -2,6 +2,7 @@
 
 Script format (episodes/<slug>.txt):
     # title: Fact Check: Does Mars Have Water Underground?
+    # description: One or two sentences for the podcast app (optional)
     # host: Veda          (optional, Gemini voice for Host)
     # guest: Rami         (optional, Gemini voice for Guest)
     Host [curious, building suspense]: Okay. Which brings us to <short pause> the famous lake.
@@ -180,6 +181,9 @@ def render(path, key):
     dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(out)],
                          capture_output=True, text=True).stdout.strip()
     print(f"  wrote {out.name} ({float(dur)/60:.1f} min)", flush=True)
+    (AUDIO / f"{slug}.json").write_text(__import__("json").dumps({
+        "rendered": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+        "seconds": round(float(dur), 1)}, indent=2))
     err = AUDIO / f"{slug}.error.txt"
     if err.exists():
         err.unlink()
