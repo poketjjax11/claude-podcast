@@ -1,4 +1,4 @@
-"""Render podcast scripts in episodes/ to MP3s in audio/ using Gemini TTS.
+"""Render queued podcast scripts in episodes/ to MP3s in audio/ using Gemini TTS.
 
 Script format (episodes/<slug>.txt):
     # title: Fact Check: Does Mars Have Water Underground?
@@ -8,22 +8,34 @@ Script format (episodes/<slug>.txt):
     Host [curious, building suspense]: Okay. Which brings us to <short pause> the famous lake.
     Guest [warm, storytelling]: The famous lake. ... |Mm-hmm.| ...
 
-- Speaker is Host or Guest. The [style] is optional and is sent as the turn's
-  delivery direction, never spoken. Inline <laugh>, <sigh>, <short pause> and
-  |interjections| stay in the text.
-- Renders every episode that has no audio/<slug>.mp3 yet, plus any slugs passed
-  as arguments (forced re-render).
-- On failure, writes audio/<slug>.error.txt so the error is visible in the repo.
+Queue behaviour:
+- Every episode without audio/<slug>.mp3 (and without an error note) is queued,
+  oldest first by the time its script was added to the repo.
+- Free-tier limits are respected: requests are spaced out (RPM), and when the
+  daily quota (RPD) runs out the run stops cleanly and the queue resumes on the
+  next scheduled run. Finished chunks are cached (.render-cache/, kept between
+  runs by actions/cache) so a long episode can be completed across days.
+- Real failures write audio/<slug>.error.txt; that episode is skipped until the
+  note is deleted (or the slug is passed as an argument to force a re-render).
+- queue.md is rewritten after each run with what's rendered, waiting, and why.
 """
-import io, os, re, sys, time, wave, subprocess, tempfile, datetime, traceback
+import io, os, re, sys, json, time, wave, hashlib, subprocess, tempfile, datetime, traceback
 from pathlib import Path
 
 MODEL = os.environ.get("TTS_MODEL", "gemini-3.8-flash-tts")
 DEFAULT_VOICES = {"Host": "Veda", "Guest": "Rami"}
-CHUNK_WORDS = 650          # ~4-5 min of audio per request; well under the output limit
+CHUNK_WORDS = int(os.environ.get("CHUNK_WORDS", "1300"))   # ~8 min of audio per request, under the ~11 min output cap
+MIN_GAP = float(os.environ.get("MIN_GAP_SECONDS", "21"))   # free tier allows 3 requests per minute
 ROOT = Path(__file__).parent
-EPISODES, AUDIO = ROOT / "episodes", ROOT / "audio"
+EPISODES, AUDIO, CACHE = ROOT / "episodes", ROOT / "audio", ROOT / ".render-cache"
+API = "https://generativelanguage.googleapis.com/v1beta"
 TURN = re.compile(r"^(Host|Guest)\s*(?:\[([^\]]*)\])?\s*:\s*(.+)$", re.I)
+_last_request = [0.0]
+STATS = {"requests": 0, "cached_chunks": 0}
+
+
+class QuotaPause(Exception):
+    """The API's quota is used up for now; stop and resume on a later run."""
 
 
 def parse(path):
@@ -56,9 +68,6 @@ def chunks(turns):
     if cur:
         out.append(cur)
     return out
-
-
-API = "https://generativelanguage.googleapis.com/v1beta"
 
 
 def to_wav_bytes(data, mime):
@@ -123,6 +132,11 @@ def find_audio(obj):
     return hits[-1] if hits else None
 
 
+def is_daily_quota(text):
+    t = text.lower().replace("_", "").replace(" ", "")
+    return any(s in t for s in ("perday", "requestsperday", "rpd", "freetierrequests"))
+
+
 def synth(key, chunk, voice_ids):
     import base64, requests
     body = {
@@ -135,22 +149,41 @@ def synth(key, chunk, voice_ids):
         "generation_config": {"speech_config": {"speakers": [
             {"speaker": s, "voice": v} for s, v in voice_ids.items()]}},
     }
-    delay = 20
+    delay, rate_limited = 20, 0
     for attempt in range(6):
+        wait = MIN_GAP - (time.time() - _last_request[0])
+        if wait > 0:
+            time.sleep(wait)
+        _last_request[0] = time.time()
+        STATS["requests"] += 1
         r = requests.post(f"{API}/interactions", json=body, timeout=600,
                           headers={"x-goog-api-key": key, "Content-Type": "application/json"})
         if r.status_code == 200:
             data = find_audio(r.json())
             if data:
-                return [to_wav_bytes(base64.b64decode(data), "audio/wav")]
+                return to_wav_bytes(base64.b64decode(data), "audio/wav")
             err = f"no audio in response: {r.text[:1500]}"
+        elif r.status_code == 429:
+            if is_daily_quota(r.text):
+                raise QuotaPause(f"daily quota reached: {r.text[:400]}")
+            rate_limited += 1
+            if rate_limited >= 4:
+                raise QuotaPause(f"still rate limited after retries: {r.text[:400]}")
+            print("  per-minute limit hit, waiting 65s", flush=True)
+            time.sleep(65)
+            continue
         else:
             err = f"HTTP {r.status_code}: {r.text[:3000]}"
-        transient = r.status_code in (429, 500, 502, 503, 504) or (r.status_code == 200)
+        transient = r.status_code in (500, 502, 503, 504) or r.status_code == 200
         if not transient or attempt == 5:
             raise RuntimeError(err)
         print(f"  transient error, retrying in {delay}s: {err[:200]}", flush=True)
         time.sleep(delay); delay = min(delay * 2, 120)
+    raise RuntimeError("gave up after repeated errors")
+
+
+def chunk_key(chunk, voice_ids):
+    return hashlib.sha256(json.dumps([MODEL, voice_ids, chunk]).encode()).hexdigest()[:24]
 
 
 def render(path, key):
@@ -160,17 +193,20 @@ def render(path, key):
     groups = chunks(turns)
     print(f"{slug}: {len(turns)} turns, {sum(len(t[2].split()) for t in turns)} words, {len(groups)} request(s), voices {voices}", flush=True)
     voice_ids = resolve_voices(key, voices)
-    print(f"  voice ids: {voice_ids}", flush=True)
-    wavs = []
+    CACHE.mkdir(exist_ok=True)
+    parts = []
     for i, g in enumerate(groups, 1):
-        wavs += synth(key, g, voice_ids)
-        print(f"  part {i}/{len(groups)} done", flush=True)
+        cached = CACHE / f"{chunk_key(g, voice_ids)}.wav"
+        if cached.exists():
+            STATS["cached_chunks"] += 1
+            print(f"  part {i}/{len(groups)} from cache", flush=True)
+        else:
+            cached.write_bytes(synth(key, g, voice_ids))
+            print(f"  part {i}/{len(groups)} done", flush=True)
+        parts.append(cached)
     with tempfile.TemporaryDirectory() as td:
         lst = Path(td) / "list.txt"
-        files = []
-        for i, w in enumerate(wavs):
-            f = Path(td) / f"p{i:03d}.wav"; f.write_bytes(w); files.append(f)
-        lst.write_text("".join(f"file '{f}'\n" for f in files))
+        lst.write_text("".join(f"file '{p.resolve()}'\n" for p in parts))
         out = AUDIO / f"{slug}.mp3"
         title = meta.get("title", slug.replace("-", " ").title())
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
@@ -181,38 +217,82 @@ def render(path, key):
     dur = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(out)],
                          capture_output=True, text=True).stdout.strip()
     print(f"  wrote {out.name} ({float(dur)/60:.1f} min)", flush=True)
-    (AUDIO / f"{slug}.json").write_text(__import__("json").dumps({
+    (AUDIO / f"{slug}.json").write_text(json.dumps({
         "rendered": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
         "seconds": round(float(dur), 1)}, indent=2))
-    err = AUDIO / f"{slug}.error.txt"
-    if err.exists():
-        err.unlink()
+    for p in parts:
+        p.unlink(missing_ok=True)
+    (AUDIO / f"{slug}.error.txt").unlink(missing_ok=True)
+
+
+def queued_at(path):
+    """When the script was first added to the repo (falls back to file time)."""
+    try:
+        out = subprocess.run(["git", "log", "--diff-filter=A", "--format=%ct", "--", str(path.relative_to(ROOT))],
+                             cwd=ROOT, capture_output=True, text=True, timeout=30).stdout.split()
+        if out:
+            return int(out[-1])
+    except Exception:
+        pass
+    return int(path.stat().st_mtime)
+
+
+def write_status(note):
+    eps = sorted(EPISODES.glob("*.txt"), key=queued_at)
+    done = [p for p in eps if (AUDIO / f"{p.stem}.mp3").exists()]
+    errs = [p for p in eps if (AUDIO / f"{p.stem}.error.txt").exists()]
+    waiting = [p for p in eps if p not in done and p not in errs]
+    def title(p):
+        for line in p.read_text(encoding="utf-8").splitlines():
+            if line.lower().startswith("# title:"):
+                return line.split(":", 1)[1].strip()
+        return p.stem
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    lines = ["# Render queue", "", f"Last run: {now}. {note}", "",
+             f"## Waiting ({len(waiting)})", *([f"- {title(p)} (`{p.stem}`)" for p in waiting] or ["- nothing queued"]), ""]
+    if errs:
+        lines += [f"## Needs a fix ({len(errs)})", *[f"- {title(p)} (`{p.stem}`), see audio/{p.stem}.error.txt" for p in errs], ""]
+    lines += [f"## Rendered ({len(done)})", *[f"- {title(p)} (`{p.stem}`)" for p in reversed(done)], ""]
+    (ROOT / "queue.md").write_text("\n".join(lines), encoding="utf-8")
 
 
 def main():
     key = os.environ.get("GEMINI_API_KEY")
     AUDIO.mkdir(exist_ok=True)
     forced = {a.strip() for a in sys.argv[1:] if a.strip()}
-    todo = [p for p in sorted(EPISODES.glob("*.txt"))
-            if p.stem in forced or not (AUDIO / f"{p.stem}.mp3").exists()]
+    todo = sorted((p for p in EPISODES.glob("*.txt")
+                   if p.stem in forced or (not (AUDIO / f"{p.stem}.mp3").exists()
+                                           and not (AUDIO / f"{p.stem}.error.txt").exists())),
+                  key=lambda p: (p.stem not in forced, queued_at(p)))
     if not todo:
-        print("nothing to render"); return
+        print("nothing to render")
+        if "--status-if-idle" in sys.argv:
+            write_status("Nothing was waiting.")
+        return
     if not key:
-        for p in todo:
-            (AUDIO / f"{p.stem}.error.txt").write_text("GEMINI_API_KEY secret is missing. Add it under Settings > Secrets and variables > Actions.\n")
+        write_status("Paused: the GEMINI_API_KEY secret is missing (Settings > Secrets and variables > Actions).")
         sys.exit(1)
-    failed = False
+    failed, rendered, note = False, [], ""
     for p in todo:
         try:
             render(p, key)
+            rendered.append(p.stem)
+        except QuotaPause as e:
+            print(f"Pausing: {e}", flush=True)
+            note = ("Paused for Gemini's daily limit; the rest resumes after the quota resets "
+                    "(midnight Pacific) on the next scheduled run.")
+            break
         except Exception:
             failed = True
             tb = traceback.format_exc()
             print(tb, flush=True)
-            note = tb[-6000:]
+            msg = tb[-6000:]
             if "voice" in tb.lower() and "not found" in tb.lower():
-                note += "\n\nAvailable voices (first part of list):\n" + list_voices(key)
-            (AUDIO / f"{p.stem}.error.txt").write_text(note)
+                msg += "\n\nAvailable voices (first part of list):\n" + list_voices(key)
+            (AUDIO / f"{p.stem}.error.txt").write_text(msg)
+    summary = (f"Rendered {len(rendered)} episode(s) using {STATS['requests']} request(s)"
+               + (f" and {STATS['cached_chunks']} cached part(s)" if STATS["cached_chunks"] else "") + ".")
+    write_status(f"{summary} {note}".strip())
     sys.exit(1 if failed else 0)
 
 

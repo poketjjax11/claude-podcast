@@ -3,6 +3,14 @@ name: Render episodes
 on:
   push:
     paths: ["episodes/**", "render.py", "build_feed.py"]
+  schedule:
+    # Gemini's daily quota resets at midnight Pacific (08:00 UTC in winter).
+    # Run shortly after the reset, then a few more times to catch anything
+    # added later in the day. Runs with an empty queue finish in seconds.
+    - cron: "17 8 * * *"
+    - cron: "17 14 * * *"
+    - cron: "17 20 * * *"
+    - cron: "17 2 * * *"
   workflow_dispatch:
     inputs:
       force:
@@ -20,36 +28,72 @@ concurrency:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check the queue
+        id: queue
+        env:
+          FORCE: ${{ inputs.force }}
+        run: |
+          n=0
+          for f in episodes/*.txt; do
+            s=$(basename "$f" .txt)
+            if [ ! -f "audio/$s.mp3" ] && [ ! -f "audio/$s.error.txt" ]; then n=$((n+1)); fi
+          done
+          if [ -n "$FORCE" ]; then n=$((n+1)); fi
+          echo "waiting=$n" >> "$GITHUB_OUTPUT"
+          echo "$n episode(s) waiting"
 
       - uses: actions/setup-python@v5
+        if: steps.queue.outputs.waiting != '0' || github.event_name == 'push'
         with:
           python-version: "3.12"
 
       - name: Install tools
+        if: steps.queue.outputs.waiting != '0' || github.event_name == 'push'
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg
           pip install -q requests
 
+      - name: Restore finished parts from earlier runs
+        if: steps.queue.outputs.waiting != '0'
+        uses: actions/cache/restore@v4
+        with:
+          path: .render-cache
+          key: render-cache-${{ github.run_id }}
+          restore-keys: render-cache-
+
       - name: Render audio
+        if: steps.queue.outputs.waiting != '0'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FORCE: ${{ inputs.force }}
-        run: python render.py $FORCE
+        run: mkdir -p .render-cache && python render.py $FORCE
 
-      - name: Build podcast feed
-        if: always()
-        run: python build_feed.py
+      - name: Save finished parts for the next run
+        if: always() && steps.queue.outputs.waiting != '0'
+        uses: actions/cache/save@v4
+        with:
+          path: .render-cache
+          key: render-cache-${{ github.run_id }}
 
-      - name: Commit audio, feed, and any error notes
-        if: always()
+      - name: Build podcast feed and queue status
+        if: always() && (steps.queue.outputs.waiting != '0' || github.event_name == 'push')
+        run: |
+          python build_feed.py
+          [ -f queue.md ] || python render.py --status-if-idle
+
+      - name: Commit audio, feed, queue status, and any error notes
+        if: always() && (steps.queue.outputs.waiting != '0' || github.event_name == 'push')
         run: |
           git config user.name "podcast-bot"
           git config user.email "podcast-bot@users.noreply.github.com"
-          git add audio feed.xml
+          git add audio feed.xml queue.md 2>/dev/null || true
           if git diff --cached --quiet; then exit 0; fi
           git commit -m "Render audio [skip ci]"
           git pull --rebase
