@@ -5,15 +5,15 @@ Free tier renders about 5 twelve-minute episodes a day (10 requests, 2 per episo
 
 Status values: planned → written → queued → rendered.
 
-## Batch 1: queued 2026-12-02 (renders after the 2026-12-03 reset)
+## Batch 1: rendered 2026-12-03
 
 | Slug | Title | Status |
 |---|---|---|
-| temples-01-gobekli-tepe | Temples Before Farming, Part 1: Göbekli Tepe | queued |
-| temples-02-karahan-tepe | Temples Before Farming, Part 2: Karahan Tepe and the Stone Hills | queued |
-| fact-check-pyramid-slaves | Fact Check: Did Slaves Build the Pyramids? | queued |
-| explainer-time-crystals | Explainer: Time Crystals, the Matter That Ticks Forever | queued |
-| explainer-toddler-language | Explainer: How Toddlers Crack the Code of Language | queued |
+| temples-01-gobekli-tepe | Temples Before Farming, Part 1: Göbekli Tepe | rendered |
+| temples-02-karahan-tepe | Temples Before Farming, Part 2: Karahan Tepe and the Stone Hills | rendered |
+| fact-check-pyramid-slaves | Fact Check: Did Slaves Build the Pyramids? | rendered |
+| explainer-time-crystals | Explainer: Time Crystals, the Matter That Ticks Forever | rendered |
+| explainer-toddler-language | Explainer: How Toddlers Crack the Code of Language | rendered |
 
 ## Batch 2: to write and queue next (language, then the Minoans)
 
