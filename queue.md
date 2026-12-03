@@ -1,15 +1,16 @@
 # Render queue
 
-Last run: 2026-12-03 03:42 UTC. Rendered 0 episode(s) using 1 request(s). Paused for Gemini's daily limit; the rest resumes after the quota resets (midnight Pacific) on the next scheduled run.
+Last run: 2026-12-03 11:48 UTC. Rendered 5 episode(s) using 10 request(s).
 
-## Waiting (5)
-- Temples Before Farming, Part 1: Göbekli Tepe (`temples-01-gobekli-tepe`)
-- Temples Before Farming, Part 2: Karahan Tepe and the Stone Hills (`temples-02-karahan-tepe`)
-- Fact Check: Did Slaves Build the Pyramids? (`fact-check-pyramid-slaves`)
-- Explainer: Time Crystals, the Matter That Ticks Forever (`explainer-time-crystals`)
+## Waiting (0)
+- nothing queued
+
+## Rendered (10)
 - Explainer: How Toddlers Crack the Code of Language (`explainer-toddler-language`)
-
-## Rendered (5)
+- Explainer: Time Crystals, the Matter That Ticks Forever (`explainer-time-crystals`)
+- Fact Check: Did Slaves Build the Pyramids? (`fact-check-pyramid-slaves`)
+- Temples Before Farming, Part 2: Karahan Tepe and the Stone Hills (`temples-02-karahan-tepe`)
+- Temples Before Farming, Part 1: Göbekli Tepe (`temples-01-gobekli-tepe`)
 - Lost Worlds: The Indus Script, the Writing Nobody Can Read (`lost-civ-indus-script`)
 - Lost Worlds: The Natufians, the First People to Stay Put (`lost-civ-natufians`)
 - Lost Worlds: Derinkuyu, the City Beneath Cappadocia (`lost-civ-derinkuyu`)

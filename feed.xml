@@ -13,7 +13,57 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 03 Dec 2026 03:42:33 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 11:48:17 +0000</lastBuildDate>
+    <item>
+      <title>Explainer: How Toddlers Crack the Code of Language</title>
+      <description>Nobody hands a baby a grammar book, yet by age two most are stringing words together. The statistics babies run on our speech, what's happening around eighteen months, why back-and-forth beats word counts, and what parents can actually do.</description>
+      <itunes:summary>Nobody hands a baby a grammar book, yet by age two most are stringing words together. The statistics babies run on our speech, what's happening around eighteen months, why back-and-forth beats word counts, and what parents can actually do.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/explainer-toddler-language.mp3" length="6697453" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-explainer-toddler-language</guid>
+      <pubDate>Thu, 03 Dec 2026 11:48:14 +0000</pubDate>
+      <itunes:duration>0:09:18</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Explainer: Time Crystals, the Matter That Ticks Forever</title>
+      <description>A crystal repeats in space. A time crystal repeats in time, ticking without running down. What that actually means, why it isn't a perpetual motion machine, and why physicists now want to use time crystals as memory for quantum computers.</description>
+      <itunes:summary>A crystal repeats in space. A time crystal repeats in time, ticking without running down. What that actually means, why it isn't a perpetual motion machine, and why physicists now want to use time crystals as memory for quantum computers.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/explainer-time-crystals.mp3" length="7065785" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-explainer-time-crystals</guid>
+      <pubDate>Thu, 03 Dec 2026 11:47:00 +0000</pubDate>
+      <itunes:duration>0:09:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Fact Check: Did Slaves Build the Pyramids?</title>
+      <description>The movie image is whips and chained captives. The archaeology shows a town of bakeries, meat rations, honored tombs, and a 4,500-year-old work diary. Plus what the first full ancient Egyptian genome adds.</description>
+      <itunes:summary>The movie image is whips and chained captives. The archaeology shows a town of bakeries, meat rations, honored tombs, and a 4,500-year-old work diary. Plus what the first full ancient Egyptian genome adds.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/fact-check-pyramid-slaves.mp3" length="6371437" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-fact-check-pyramid-slaves</guid>
+      <pubDate>Thu, 03 Dec 2026 11:45:44 +0000</pubDate>
+      <itunes:duration>0:08:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Temples Before Farming, Part 2: Karahan Tepe and the Stone Hills</title>
+      <description>Göbekli Tepe turns out to have a dozen siblings. At Karahan Tepe, a room of stone pillars watched over by a carved human head, a new pillar with a face, and over 250 T-pillars are changing what we think these places were for.</description>
+      <itunes:summary>Göbekli Tepe turns out to have a dozen siblings. At Karahan Tepe, a room of stone pillars watched over by a carved human head, a new pillar with a face, and over 250 T-pillars are changing what we think these places were for.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/temples-02-karahan-tepe.mp3" length="6211903" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-temples-02-karahan-tepe</guid>
+      <pubDate>Thu, 03 Dec 2026 11:44:34 +0000</pubDate>
+      <itunes:duration>0:08:38</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Temples Before Farming, Part 1: Göbekli Tepe</title>
+      <description>Eleven and a half thousand years ago, hunter-gatherers in what's now Turkey carved and raised stone pillars as tall as a giraffe. What Göbekli Tepe is, who built it, and why archaeologists now argue about whether it was a temple at all.</description>
+      <itunes:summary>Eleven and a half thousand years ago, hunter-gatherers in what's now Turkey carved and raised stone pillars as tall as a giraffe. What Göbekli Tepe is, who built it, and why archaeologists now argue about whether it was a temple at all.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/temples-01-gobekli-tepe.mp3" length="7019068" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-temples-01-gobekli-tepe</guid>
+      <pubDate>Thu, 03 Dec 2026 11:43:28 +0000</pubDate>
+      <itunes:duration>0:09:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lost Worlds: The Indus Script, the Writing Nobody Can Read</title>
       <description>A civilization bigger than Egypt left thousands of inscriptions, and after a century nobody can read them. Why the Indus script is so hard, the fight over whether it's even writing, and the million-dollar prize waiting for whoever cracks it.</description>
