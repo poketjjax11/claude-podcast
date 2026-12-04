@@ -13,7 +13,57 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 03 Dec 2026 11:48:17 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:12:37 +0000</lastBuildDate>
+    <item>
+      <title>The Minoans, Part 2: Santorini, Atlantis, and the End</title>
+      <description>A Bronze Age town buried in volcanic ash where nobody seems to have died, the long fight over when Santorini erupted, a fact check of "the Minoans inspired Atlantis," and how Greek-speaking Mycenaeans took over Knossos, revealed by a script an architect cracked in 1952.</description>
+      <itunes:summary>A Bronze Age town buried in volcanic ash where nobody seems to have died, the long fight over when Santorini erupted, a fact check of "the Minoans inspired Atlantis," and how Greek-speaking Mycenaeans took over Knossos, revealed by a script an architect cracked in 1952.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/minoans-02-thera-atlantis.mp3" length="8552568" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-minoans-02-thera-atlantis</guid>
+      <pubDate>Fri, 04 Dec 2026 09:12:32 +0000</pubDate>
+      <itunes:duration>0:11:53</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Minoans, Part 1: Knossos and the Labyrinth</title>
+      <description>Bull-leapers, a palace of hundreds of rooms, a script nobody can read, and a mysterious stone ring found under a new airport. Who the Minoans of Crete were, and how much of what we picture is really Arthur Evans's concrete and imagination.</description>
+      <itunes:summary>Bull-leapers, a palace of hundreds of rooms, a script nobody can read, and a mysterious stone ring found under a new airport. Who the Minoans of Crete were, and how much of what we picture is really Arthur Evans's concrete and imagination.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/minoans-01-knossos.mp3" length="8424038" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-minoans-01-knossos</guid>
+      <pubDate>Fri, 04 Dec 2026 09:11:01 +0000</pubDate>
+      <itunes:duration>0:11:42</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The First Words, Part 3: When Did Language Begin?</title>
+      <description>Did language arrive in a sudden leap or grow over a million years? Children who invented a new language in a single generation, gesture-first theories, a 2026 campfire hypothesis, a genetic clock pointing to at least 135,000 years ago, and why Göbekli Tepe is evidence of speech.</description>
+      <itunes:summary>Did language arrive in a sudden leap or grow over a million years? Children who invented a new language in a single generation, gesture-first theories, a 2026 campfire hypothesis, a genetic clock pointing to at least 135,000 years ago, and why Göbekli Tepe is evidence of speech.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/first-words-03-when-language-began.mp3" length="8092704" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-first-words-03-when-language-began</guid>
+      <pubDate>Fri, 04 Dec 2026 09:09:34 +0000</pubDate>
+      <itunes:duration>0:11:14</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The First Words, Part 2: Did Neanderthals and Denisovans Talk?</title>
+      <description>Eagle-talon jewelry, rings of stalagmites built deep in a dark cave, disputed Neanderthal cave art, and a skull hidden down a well that turned out to be a Denisovan. What our closest cousins did, and what it says about whether they had language.</description>
+      <itunes:summary>Eagle-talon jewelry, rings of stalagmites built deep in a dark cave, disputed Neanderthal cave art, and a skull hidden down a well that turned out to be a Denisovan. What our closest cousins did, and what it says about whether they had language.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/first-words-02-neanderthals-denisovans.mp3" length="8898961" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-first-words-02-neanderthals-denisovans</guid>
+      <pubDate>Fri, 04 Dec 2026 09:08:07 +0000</pubDate>
+      <itunes:duration>0:12:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The First Words, Part 1: What It Takes to Talk</title>
+      <description>Fossils can't speak, so how could we ever know who talked first? A tiny throat bone from a sixty-thousand-year-old Neanderthal, ears tuned to speech, a monkey who could have said "will you marry me," and why FOXP2 isn't the language gene.</description>
+      <itunes:summary>Fossils can't speak, so how could we ever know who talked first? A tiny throat bone from a sixty-thousand-year-old Neanderthal, ears tuned to speech, a monkey who could have said "will you marry me," and why FOXP2 isn't the language gene.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/first-words-01-what-it-takes.mp3" length="9261942" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-first-words-01-what-it-takes</guid>
+      <pubDate>Fri, 04 Dec 2026 09:06:33 +0000</pubDate>
+      <itunes:duration>0:12:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Explainer: How Toddlers Crack the Code of Language</title>
       <description>Nobody hands a baby a grammar book, yet by age two most are stringing words together. The statistics babies run on our speech, what's happening around eighteen months, why back-and-forth beats word counts, and what parents can actually do.</description>

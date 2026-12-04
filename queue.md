@@ -1,11 +1,16 @@
 # Render queue
 
-Last run: 2026-12-03 11:48 UTC. Rendered 5 episode(s) using 10 request(s).
+Last run: 2026-12-04 09:12 UTC. Rendered 5 episode(s) using 10 request(s).
 
 ## Waiting (0)
 - nothing queued
 
-## Rendered (10)
+## Rendered (15)
+- The Minoans, Part 2: Santorini, Atlantis, and the End (`minoans-02-thera-atlantis`)
+- The Minoans, Part 1: Knossos and the Labyrinth (`minoans-01-knossos`)
+- The First Words, Part 3: When Did Language Begin? (`first-words-03-when-language-began`)
+- The First Words, Part 2: Did Neanderthals and Denisovans Talk? (`first-words-02-neanderthals-denisovans`)
+- The First Words, Part 1: What It Takes to Talk (`first-words-01-what-it-takes`)
 - Explainer: How Toddlers Crack the Code of Language (`explainer-toddler-language`)
 - Explainer: Time Crystals, the Matter That Ticks Forever (`explainer-time-crystals`)
 - Fact Check: Did Slaves Build the Pyramids? (`fact-check-pyramid-slaves`)
