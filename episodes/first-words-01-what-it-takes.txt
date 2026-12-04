@@ -1,0 +1,68 @@
+# title: The First Words, Part 1: What It Takes to Talk
+# description: Fossils can't speak, so how could we ever know who talked first? A tiny throat bone from a sixty-thousand-year-old Neanderthal, ears tuned to speech, a monkey who could have said "will you marry me," and why FOXP2 isn't the language gene.
+# host: Veda
+# guest: Rami
+Host [warm, storytelling]: In twenty sixteen, a team led by Tecumseh Fitch at the University of Vienna did something a little strange. They took X-ray videos of a macaque monkey named Emiliano while he yawned, chewed, cooed, and made faces. Then they used those images to build a computer model of his throat and mouth, and asked it to say a sentence.
+Guest [curious]: What sentence?
+Host [amused]: "Will you marry me?"
+Guest [laughing]: <laugh> Romantic. Did it work?
+Host [warm]: It did. Human listeners could understand it. The monkey's vocal tract could make five clearly different vowels, which is the most common number of vowels in the world's languages. So Emiliano had the equipment to talk. He just doesn't. And he never will.
+Guest [skeptical]: Because?
+Host [knowing]: Because the hard part isn't the throat. It's the brain. And that one experiment sums up the whole problem we're tackling in this series. What does it actually take to have language, who else might have had it, and when did it begin?
+Guest [thoughtful]: And today is part one. The equipment.
+Host [warm]: The hardware and the software. And it starts with the most frustrating fact in the whole field.
+Host [matter-of-fact]: Words don't fossilize. Neither do tongues, lips, vocal cords, or the brain circuits that run them. Speech is made almost entirely of soft tissue, and soft tissue rots. So when someone asks, did Neanderthals talk, nobody can just dig up a sentence. We have to work from clues. Bones that held the soft parts in place, ears that heard the sounds, and genes that helped build the system.
+Guest [curious]: Okay, so start with the bones. Which bones even matter for talking?
+Host [explaining]: There's really one star. The hyoid, spelled H Y O I D, pronounced HIGH-oyd. It's a small U-shaped bone in your neck, just above the voice box. Put your fingers under your chin, a little back from the jaw, and swallow. |Huh.| That bump moving up and down is the hyoid at work.
+Guest [surprised]: Oh, I felt that.
+Host [warm]: What makes it special is that it doesn't touch any other bone. It just floats, held in place by muscles and ligaments. It anchors the tongue and helps lift the larynx. Which also means that when a body decays, the hyoid usually drifts away, or crumbles. It's one of the rarest bones to find in a fossil.
+Guest [curious]: So has anyone found one?
+Host [storytelling]: Yes. And this is where our first real character comes in. In nineteen eighty three, in Kebara Cave, that's keh-BAH-rah, on Mount Carmel in northern Israel, archaeologists uncovered the skeleton of an adult Neanderthal man. They call him Kebara two, nicknamed Moshe. He's about sixty thousand years old. Oddly, his skull is missing. But his jaw is there, his ribs, his spine, and, tucked in his neck, his hyoid.
+Guest [amazed]: The one bone that never survives.
+Host [warm]: Exactly. When the team described it in the journal Nature in nineteen eighty nine, the headline finding was simple. Moshe's hyoid is almost indistinguishable from a modern human's.
+Guest [skeptical]: Okay, but why was that a big deal? What did people think before?
+Host [explaining]: Before that, the loudest voice in the debate was the linguist Philip Lieberman. Back in nineteen seventy one, he and the anatomist Edmund Crelin reconstructed the vocal tract of a famous Neanderthal skull from La Chapelle aux Saints in France. They concluded the Neanderthal larynx sat high in the throat, more like a baby's or an ape's, so Neanderthals couldn't produce the full range of vowels. Not ee, ah, and oo, the corner sounds of speech.
+Guest [thoughtful]: So the hyoid was a direct rebuttal.
+Host [warm]: It was a big piece of one. Though, to be fair, people argued about it for decades. A bone can have the right outside shape and still have been used differently. So in twenty thirteen, an Italian and Australian team, led by Ruggero D'Anastasio, put Moshe's hyoid into a micro CT scanner and looked at its internal structure. Bone remodels itself depending on how it's used, a bit like a path through grass shows where people actually walk.
+Guest [interested]: So the inside of the bone records the workload. And?
+Host [warm]: And the inside of Moshe's hyoid behaved almost exactly like a modern human's under stress. The authors said that's consistent with a capacity for speech. And they were careful to say it doesn't prove it.
+Guest [dry]: Consistent with. The two most cautious words in science.
+Host [amused]: <chuckles> They earn their keep. And there's a neat contrast. In two thousand six, researchers described the hyoid of a three year old australopithecine child from Dikika in Ethiopia, about three point three million years old. That one looks like a chimpanzee's.
+Guest [curious]: So somewhere between three million years ago and Moshe, the hyoid went human.
+Host [warm]: That's the shape of it. And another clue showed up in twenty twenty two. A Japanese team led by Takeshi Nishimura at Kyoto University compared the voice boxes of forty three primate species. Nearly all of them have extra thin flaps of tissue called vocal membranes, sitting just above the vocal cords. Humans lost them.
+Guest [puzzled]: We lost something, and that helped?
+Host [explaining]: It did. Those membranes make ape calls loud, but also unstable. They break into squeals and roars. Without them, our vocal cords produce a steadier, cleaner tone, which is a better canvas for fine control.
+Guest [thoughtful]: Okay, so that's making the sounds. What about hearing them?
+Host [warm]: This is my favorite piece of evidence, because it comes at the problem from the other end. There's no point in producing subtle sounds if the listener can't tell them apart. So a team led by Mercedes Conde Valverde at the University of Alcalá in Spain, with Rolf Quam at Binghamton University in New York, did CT scans of fossil ears. Neanderthals, and also much older fossils from the Sima de los Huesos, that's SEE-mah deh los WAY-sohs, the Pit of the Bones, in northern Spain. Those are about four hundred thirty thousand years old, early relatives on the Neanderthal line.
+Guest [curious]: And you can tell what an ear could hear from the bones?
+Host [explaining]: Roughly, yes. The size and shape of the ear canal, eardrum, and the tiny middle ear bones act like a tuned instrument. You can model which frequencies come through best. In twenty twenty one, they published the results. The Neanderthals heard best in a pattern much closer to ours, including better hearing in the range from about four to five thousand hertz, which is where a lot of consonants live. And they had what's called a wide occupied bandwidth, meaning a broad band of frequencies they heard well, very close to modern humans.
+Guest [summing up]: So, translation. Their ears were built to pick out speech sounds. Especially consonants.
+Host [warm]: That's the translation. The older Pit of the Bones fossils were less like us. So the Neanderthal line's hearing seems to have shifted toward ours over time. The authors argued Neanderthals had a communication system as complex and efficient as human speech. But ears tell you about capacity, not about what was said.
+Guest [thoughtful]: Okay, so throat bone, check. Ears, check. Which brings us back to Emiliano the monkey. If anatomy isn't the bottleneck, what is?
+Host [explaining]: Wiring. Fitch's team pointed out that monkeys lack strong direct connections from the brain's motor cortex down to the neurons that control the larynx. Humans have them. That's what lets us control pitch and voicing voluntarily, fast and precisely. Monkeys also lack the tight links between hearing areas and movement areas that let us copy a sound we just heard.
+Guest [curious]: Is there any way to see how a change like that might evolve?
+Host [warm]: There's a lovely study from just this May, twenty twenty six, in Nature, from Cold Spring Harbor Laboratory in New York. They studied Alston's singing mice, little rodents from Central American cloud forests that sing back and forth to each other. Their brains look almost identical to ordinary lab mice. No new regions. But the number of neurons connecting the part of the brain that controls the mouth to hearing and vocal centers had roughly tripled.
+Guest [interested]: So not a new part. Just more cables between existing parts.
+Host [warm]: That's it. It's mice, not people, and the researchers were clear about that. But it's a model for how a big change in vocal ability can come from a targeted bit of rewiring. Which, by the way, is exactly the kind of change that would never show up in a fossil.
+Host [warm]: And that brings us to the last clue. The genes. And I have to start with the most famous one, which is also the most misunderstood.
+Guest [knowing]: Let me guess. The so-called language gene.
+Host [warm, storytelling]: FOXP2. Spelled F O X P two. The story starts with a family in London, known in the research literature only as the K E family. Across three generations, about half of the members had a severe speech disorder. They struggled to coordinate the rapid mouth and tongue movements speech requires, and many also had trouble with parts of grammar. In two thousand one, a team at Oxford traced it to a change in a single letter of one gene. FOXP2.
+Guest [curious]: And the headlines went wild.
+Host [sigh]: <sigh> The headlines went wild. Language gene found. But here's the thing. FOXP2 is not a gene for words or grammar. It's a gene that controls other genes. A master switch that turns dozens of other genes up or down, especially in brain circuits for learning sequences of movements. Mice have it. Songbirds have it, and when scientists turned it down in young zebra finches, the birds had trouble learning their songs accurately.
+Guest [summing up]: So it's less the language gene and more the, practice-your-moves gene.
+Host [amused]: <chuckles> I'll take that. It's part of the machinery for learning complex motor sequences, and speech happens to be the most complex motor sequence we do. Now, here's where it connects to our question. The human version of the FOXP2 protein differs from the chimpanzee version by two small changes. And in two thousand seven, a team at the Max Planck Institute in Leipzig extracted Neanderthal DNA and checked.
+Guest [curious]: And?
+Host [warm]: Neanderthals had the same two changes we do. So whatever those changes did, it isn't something that separates us from them.
+Guest [thoughtful]: Does that mean Neanderthals could talk?
+Host [cautious]: It means they weren't missing that particular piece. And there's a twist. Early studies suggested FOXP2 had been strongly favored by natural selection recently in our own lineage, a so-called selective sweep. But a larger study in twenty eighteen, in the journal Cell, looked again with much more data and found no evidence for that sweep in modern humans.
+Guest [dry]: So the language gene isn't a language gene, and the special recent change wasn't special or recent.
+Host [laughing]: <laugh> That's a fair summary of twenty years of headlines. The real lesson is that language is built by many genes working together, mostly ones that tune when and where other genes switch on. We'll come back to some fascinating new work on exactly those switches in part three.
+Guest [thoughtful]: You know, this reminds me of the toddler episode. All the machinery that lets a baby crack language before age two.
+Host [warm]: It's the same story from the other side. A toddler shows you what the system can do. The fossils and genes try to tell you when the system was assembled. And so far, what they're saying is surprising. Every piece we can test, the hyoid, the ears, FOXP2, points the same way. Neanderthals had the equipment.
+Guest [skeptical]: But equipment isn't the same as using it. Emiliano has the throat.
+Host [warm]: Exactly right. And that's the honest limit of anatomy. A violin doesn't prove anyone played music. For that, you need a different kind of evidence. Not the instrument, but traces of what was done with it.
+Guest [thoughtful, wrapping up]: Okay, let me sum it up. Speech is soft tissue, so we work from indirect clues. Moshe the Neanderthal, sixty thousand years old, had a hyoid that looks and behaves like ours. Neanderthal ears were tuned to the frequencies of speech, especially consonants. Monkeys have throats that could talk, but not the brain wiring, which tells you the brain is the real bottleneck. And FOXP2 is a master switch for learning movement sequences, not the language gene, and Neanderthals had our version.
+Host [warm, wrapping up]: That's it. Everything we can measure says they could have. Which leaves the big question hanging. Did anyone besides us actually talk?
+Guest [hooked]: And how would we ever know?
+Host [teasing]: By looking at what they did. Next time, eagle talons worn as jewelry a hundred and thirty thousand years ago, rings of broken stalagmites built deep in a pitch-black French cave, and a skull that was hidden down a well for eighty five years before it turned out to be the first real face of the Denisovans.
+Guest [warm]: The First Words, part two. Thanks for listening.
