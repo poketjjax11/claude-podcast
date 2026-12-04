@@ -15,7 +15,17 @@ Status values: planned → written → queued → rendered.
 | explainer-time-crystals | Explainer: Time Crystals, the Matter That Ticks Forever | rendered |
 | explainer-toddler-language | Explainer: How Toddlers Crack the Code of Language | rendered |
 
-## Batch 2: to write and queue next (language, then the Minoans)
+## Batch 2: rendered 2026-12-04 (language, then the Minoans)
+
+| Slug | Title | Status |
+|---|---|---|
+| first-words-01-what-it-takes | The First Words, Part 1: What It Takes to Talk | rendered (12:51) |
+| first-words-02-neanderthals-denisovans | The First Words, Part 2: Did Neanderthals and Denisovans Talk? | rendered (12:21) |
+| first-words-03-when-language-began | The First Words, Part 3: When Did Language Begin? | rendered (11:14) |
+| minoans-01-knossos | The Minoans, Part 1: Knossos and the Labyrinth | rendered (11:41) |
+| minoans-02-thera-atlantis | The Minoans, Part 2: Santorini, Atlantis, and the End | rendered (11:52) |
+
+Original outlines, kept for reference:
 
 ### Series: The First Words (3 parts), slugs `first-words-0N-...`
 Thread: what it takes to have language, who else might have had it, and when it began. Part 1 of Temples (Göbekli Tepe) already teased this series as the place to return to "coordination needs language"; pay that off in part 3. The toddler explainer (batch 1) ends on babies rerunning language evolution; callback lightly.
@@ -27,7 +37,8 @@ Thread: what it takes to have language, who else might have had it, and when it 
 1. `minoans-01-knossos`: Arthur Evans and Knossos, palace culture, bull-leaping, frescoes, the undeciphered Linear A, the 2024 labyrinth-like circular structure found on Papoura hill (Kastelli airport site), and how much of Knossos is Evans's reconstruction.
 2. `minoans-02-thera-atlantis`: The Thera (Santorini) eruption and its dating debate, Akrotiri, the Fact Check of "the Minoans inspired Atlantis", decline, and the Mycenaean takeover (Linear B, deciphered by Michael Ventris; tease the Bronze Age Collapse series).
 
-## Batch 3: to write and queue after batch 2
+## Batch 3: to write and queue next
+Minoans part 2 ends by teasing the Bronze Age Collapse series as "coming soon".
 
 ### Series: The Bronze Age Collapse (4 parts), slugs `bronze-age-0N-...`
 Thread: a globalized world, its sudden fall around 1177 BC, and what grew from the ruins. Draw on Eric Cline's work, and check newer climate and ancient DNA studies.
