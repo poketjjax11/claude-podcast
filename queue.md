@@ -1,11 +1,15 @@
 # Render queue
 
-Last run: 2026-12-04 09:12 UTC. Rendered 5 episode(s) using 10 request(s).
+Last run: 2026-12-05 09:04 UTC. Rendered 4 episode(s) using 9 request(s). Paused for Gemini's daily limit; the rest resumes after the quota resets (midnight Pacific) on the next scheduled run.
 
-## Waiting (0)
-- nothing queued
+## Waiting (1)
+- Lost Worlds: Who Were the Phoenicians, Really? (`lost-civ-phoenicians`)
 
-## Rendered (15)
+## Rendered (19)
+- The Bronze Age Collapse, Part 4: What Grew From the Ruins (`bronze-age-04-aftermath`)
+- The Bronze Age Collapse, Part 3: The Perfect Storm (`bronze-age-03-perfect-storm`)
+- The Bronze Age Collapse, Part 2: The Sea Peoples (`bronze-age-02-sea-peoples`)
+- The Bronze Age Collapse, Part 1: A Connected World (`bronze-age-01-connected-world`)
 - The Minoans, Part 2: Santorini, Atlantis, and the End (`minoans-02-thera-atlantis`)
 - The Minoans, Part 1: Knossos and the Labyrinth (`minoans-01-knossos`)
 - The First Words, Part 3: When Did Language Begin? (`first-words-03-when-language-began`)

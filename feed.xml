@@ -13,7 +13,47 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 04 Dec 2026 09:12:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 09:04:32 +0000</lastBuildDate>
+    <item>
+      <title>The Bronze Age Collapse, Part 4: What Grew From the Ruins</title>
+      <description>An Egyptian envoy humiliated in a Lebanese port, a Greek world that forgot how to write, Hittite kings who survived in Syria, the switch to iron, and the alphabet that the Phoenicians spread across the sea. The end of the Bronze Age, and the beginning of ours.</description>
+      <itunes:summary>An Egyptian envoy humiliated in a Lebanese port, a Greek world that forgot how to write, Hittite kings who survived in Syria, the switch to iron, and the alphabet that the Phoenicians spread across the sea. The end of the Bronze Age, and the beginning of ours.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/bronze-age-04-aftermath.mp3" length="8243805" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-bronze-age-04-aftermath</guid>
+      <pubDate>Sat, 05 Dec 2026 09:04:28 +0000</pubDate>
+      <itunes:duration>0:11:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Bronze Age Collapse, Part 3: The Perfect Storm</title>
+      <description>Pollen from the bottom of the Sea of Galilee, three terrible years locked in tree rings, a 2026 climate study, earthquakes, famine, and revolt. Why the Bronze Age world fell, and why connected systems can fail all at once.</description>
+      <itunes:summary>Pollen from the bottom of the Sea of Galilee, three terrible years locked in tree rings, a 2026 climate study, earthquakes, famine, and revolt. Why the Bronze Age world fell, and why connected systems can fail all at once.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/bronze-age-03-perfect-storm.mp3" length="7927193" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-bronze-age-03-perfect-storm</guid>
+      <pubDate>Sat, 05 Dec 2026 09:02:58 +0000</pubDate>
+      <itunes:duration>0:11:00</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Bronze Age Collapse, Part 2: The Sea Peoples</title>
+      <description>A pharaoh's temple wall boasts of crushing invaders from the sea, and a desperate king at Ugarit writes that enemy ships have burned his cities. Who the Sea Peoples were, what ancient DNA says about the Philistines, and why blaming them alone doesn't work.</description>
+      <itunes:summary>A pharaoh's temple wall boasts of crushing invaders from the sea, and a desperate king at Ugarit writes that enemy ships have burned his cities. Who the Sea Peoples were, what ancient DNA says about the Philistines, and why blaming them alone doesn't work.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/bronze-age-02-sea-peoples.mp3" length="8200223" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-bronze-age-02-sea-peoples</guid>
+      <pubDate>Sat, 05 Dec 2026 09:01:30 +0000</pubDate>
+      <itunes:duration>0:11:23</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Bronze Age Collapse, Part 1: A Connected World</title>
+      <description>A shipwreck holding ten tons of copper, a gold scarab with Nefertiti's name, and kings who called each other brother while bickering over gold. The surprisingly global world of the Late Bronze Age, just before it fell apart.</description>
+      <itunes:summary>A shipwreck holding ten tons of copper, a gold scarab with Nefertiti's name, and kings who called each other brother while bickering over gold. The surprisingly global world of the Late Bronze Age, just before it fell apart.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/bronze-age-01-connected-world.mp3" length="8457584" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-bronze-age-01-connected-world</guid>
+      <pubDate>Sat, 05 Dec 2026 09:00:03 +0000</pubDate>
+      <itunes:duration>0:11:45</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Minoans, Part 2: Santorini, Atlantis, and the End</title>
       <description>A Bronze Age town buried in volcanic ash where nobody seems to have died, the long fight over when Santorini erupted, a fact check of "the Minoans inspired Atlantis," and how Greek-speaking Mycenaeans took over Knossos, revealed by a script an architect cracked in 1952.</description>
