@@ -13,7 +13,17 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 05 Dec 2026 09:04:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 10:53:12 +0000</lastBuildDate>
+    <item>
+      <title>Lost Worlds: Who Were the Phoenicians, Really?</title>
+      <description>Purple dye from rotting sea snails, sailors who may have rounded Africa, the rise and fall of Carthage, and a 2025 ancient DNA study that found the Phoenicians of the western Mediterranean had almost no ancestors from Phoenicia. A people defined by culture more than blood.</description>
+      <itunes:summary>Purple dye from rotting sea snails, sailors who may have rounded Africa, the rise and fall of Carthage, and a 2025 ancient DNA study that found the Phoenicians of the western Mediterranean had almost no ancestors from Phoenicia. A people defined by culture more than blood.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/lost-civ-phoenicians.mp3" length="8516512" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-lost-civ-phoenicians</guid>
+      <pubDate>Sat, 05 Dec 2026 10:53:10 +0000</pubDate>
+      <itunes:duration>0:11:50</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Bronze Age Collapse, Part 4: What Grew From the Ruins</title>
       <description>An Egyptian envoy humiliated in a Lebanese port, a Greek world that forgot how to write, Hittite kings who survived in Syria, the switch to iron, and the alphabet that the Phoenicians spread across the sea. The end of the Bronze Age, and the beginning of ours.</description>
