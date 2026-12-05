@@ -37,7 +37,17 @@ Thread: what it takes to have language, who else might have had it, and when it 
 1. `minoans-01-knossos`: Arthur Evans and Knossos, palace culture, bull-leaping, frescoes, the undeciphered Linear A, the 2024 labyrinth-like circular structure found on Papoura hill (Kastelli airport site), and how much of Knossos is Evans's reconstruction.
 2. `minoans-02-thera-atlantis`: The Thera (Santorini) eruption and its dating debate, Akrotiri, the Fact Check of "the Minoans inspired Atlantis", decline, and the Mycenaean takeover (Linear B, deciphered by Michael Ventris; tease the Bronze Age Collapse series).
 
-## Batch 3: to write and queue next
+## Batch 3: written and queued 2026-12-05 (Bronze Age Collapse, then the Phoenicians)
+
+| Slug | Title | Status |
+|---|---|---|
+| bronze-age-01-connected-world | The Bronze Age Collapse, Part 1: A Connected World | rendered (11:44) |
+| bronze-age-02-sea-peoples | The Bronze Age Collapse, Part 2: The Sea Peoples | rendered (11:23) |
+| bronze-age-03-perfect-storm | The Bronze Age Collapse, Part 3: The Perfect Storm | rendered (11:00) |
+| bronze-age-04-aftermath | The Bronze Age Collapse, Part 4: What Grew From the Ruins | rendered (11:26) |
+| lost-civ-phoenicians | Lost Worlds: Who Were the Phoenicians, Really? | queued (daily limit hit 2026-12-05; renders on the first scheduled run after midnight Pacific, about 08:17 UTC 2026-12-06) |
+
+With batch 3 queued, every episode in this release plan is written. Original outlines, kept for reference:
 Minoans part 2 ends by teasing the Bronze Age Collapse series as "coming soon".
 
 ### Series: The Bronze Age Collapse (4 parts), slugs `bronze-age-0N-...`
