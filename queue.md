@@ -1,11 +1,13 @@
 # Render queue
 
-Last run: 2026-12-05 10:53 UTC. Rendered 1 episode(s) using 2 request(s).
+Last run: 2026-12-07 03:11 UTC. Rendered 2 episode(s) using 5 request(s).
 
 ## Waiting (0)
 - nothing queued
 
-## Rendered (20)
+## Rendered (22)
+- Light and Heat, Part 2: Bulbs, Sparks, and Glowing Rocks (`light-energy-02-bulbs-and-sparks`)
+- Light and Heat, Part 1: Everything Is Glowing (`light-energy-01-everything-glows`)
 - Lost Worlds: Who Were the Phoenicians, Really? (`lost-civ-phoenicians`)
 - The Bronze Age Collapse, Part 4: What Grew From the Ruins (`bronze-age-04-aftermath`)
 - The Bronze Age Collapse, Part 3: The Perfect Storm (`bronze-age-03-perfect-storm`)

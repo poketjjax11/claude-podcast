@@ -13,7 +13,27 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 05 Dec 2026 10:53:12 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:11:05 +0000</lastBuildDate>
+    <item>
+      <title>Light and Heat, Part 2: Bulbs, Sparks, and Glowing Rocks</title>
+      <description>What electrons really do in a wire, why an old bulb is a heater that happens to glow, how an LED makes light directly, why flint on steel throws off burning iron, and why quartz pebbles flash with a cold light that scientists still argue about.</description>
+      <itunes:summary>What electrons really do in a wire, why an old bulb is a heater that happens to glow, how an LED makes light directly, why flint on steel throws off burning iron, and why quartz pebbles flash with a cold light that scientists still argue about.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/light-energy-02-bulbs-and-sparks.mp3" length="12688172" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-light-energy-02-bulbs-and-sparks</guid>
+      <pubDate>Mon, 07 Dec 2026 03:11:02 +0000</pubDate>
+      <itunes:duration>0:17:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Light and Heat, Part 1: Everything Is Glowing</title>
+      <description>You're glowing right now, just not in colors you can see. How photons get absorbed, why glass is clear and microwaves heat water, where the energy goes next, and how jiggling atoms make brand new light, the puzzle that gave birth to quantum physics.</description>
+      <itunes:summary>You're glowing right now, just not in colors you can see. How photons get absorbed, why glass is clear and microwaves heat water, where the energy goes next, and how jiggling atoms make brand new light, the puzzle that gave birth to quantum physics.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/light-energy-01-everything-glows.mp3" length="11003264" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-light-energy-01-everything-glows</guid>
+      <pubDate>Mon, 07 Dec 2026 03:08:51 +0000</pubDate>
+      <itunes:duration>0:15:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Lost Worlds: Who Were the Phoenicians, Really?</title>
       <description>Purple dye from rotting sea snails, sailors who may have rounded Africa, the rise and fall of Carthage, and a 2025 ancient DNA study that found the Phoenicians of the western Mediterranean had almost no ancestors from Phoenicia. A people defined by culture more than blood.</description>
