@@ -13,7 +13,27 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 07 Dec 2026 03:11:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:21:41 +0000</lastBuildDate>
+    <item>
+      <title>The Paper Trail, Part 2: The Blue Book Years</title>
+      <description>From Kenneth Arnold's "saucers" and Roswell to Project Blue Book's 12,618 cases, the CIA panel that wanted public interest reduced, and the spy planes behind half the sightings. What the government actually documented between 1947 and 1969.</description>
+      <itunes:summary>From Kenneth Arnold's "saucers" and Roswell to Project Blue Book's 12,618 cases, the CIA panel that wanted public interest reduced, and the spy planes behind half the sightings. What the government actually documented between 1947 and 1969.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/ufo-record-02-blue-book.mp3" length="8760389" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-ufo-record-02-blue-book</guid>
+      <pubDate>Mon, 07 Dec 2026 03:20:54 +0000</pubDate>
+      <itunes:duration>0:12:10</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>The Paper Trail, Part 1: How to Grade a UFO Claim</title>
+      <description>A UFO series built only on official records and named firsthand witnesses. Part one sets up the ruler: a four-rung evidence ladder, what "unidentified" really means in government reports, and why most cases dissolve once the data comes in.</description>
+      <itunes:summary>A UFO series built only on official records and named firsthand witnesses. Part one sets up the ruler: a four-rung evidence ladder, what "unidentified" really means in government reports, and why most cases dissolve once the data comes in.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/ufo-record-01-grading.mp3" length="8125305" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-ufo-record-01-grading</guid>
+      <pubDate>Mon, 07 Dec 2026 03:19:26 +0000</pubDate>
+      <itunes:duration>0:11:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Light and Heat, Part 2: Bulbs, Sparks, and Glowing Rocks</title>
       <description>What electrons really do in a wire, why an old bulb is a heater that happens to glow, how an LED makes light directly, why flint on steel throws off burning iron, and why quartz pebbles flash with a cold light that scientists still argue about.</description>

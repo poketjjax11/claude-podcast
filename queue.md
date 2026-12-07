@@ -1,11 +1,13 @@
 # Render queue
 
-Last run: 2026-12-07 03:11 UTC. Rendered 2 episode(s) using 5 request(s).
+Last run: 2026-12-07 03:21 UTC. Rendered 2 episode(s) using 6 request(s). Paused for Gemini's daily limit; the rest resumes after the quota resets (midnight Pacific) on the next scheduled run.
 
-## Waiting (0)
-- nothing queued
+## Waiting (1)
+- The Paper Trail, Part 3: The Navy Videos (`ufo-record-03-navy-videos`)
 
-## Rendered (22)
+## Rendered (24)
+- The Paper Trail, Part 2: The Blue Book Years (`ufo-record-02-blue-book`)
+- The Paper Trail, Part 1: How to Grade a UFO Claim (`ufo-record-01-grading`)
 - Light and Heat, Part 2: Bulbs, Sparks, and Glowing Rocks (`light-energy-02-bulbs-and-sparks`)
 - Light and Heat, Part 1: Everything Is Glowing (`light-energy-01-everything-glows`)
 - Lost Worlds: Who Were the Phoenicians, Really? (`lost-civ-phoenicians`)
