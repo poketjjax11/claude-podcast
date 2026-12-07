@@ -1,9 +1,13 @@
 # Render queue
 
-Last run: 2026-12-07 03:21 UTC. Rendered 2 episode(s) using 6 request(s). Paused for Gemini's daily limit; the rest resumes after the quota resets (midnight Pacific) on the next scheduled run.
+Last run: 2026-12-07 03:22 UTC. Rendered 0 episode(s) using 1 request(s) and 1 cached part(s). Paused for Gemini's daily limit; the rest resumes after the quota resets (midnight Pacific) on the next scheduled run.
 
-## Waiting (1)
+## Waiting (5)
 - The Paper Trail, Part 3: The Navy Videos (`ufo-record-03-navy-videos`)
+- The Paper Trail, Part 5: When the Government Did Lie (`ufo-record-05-deception`)
+- The Paper Trail, Part 6: The Best Unexplained Cases (`ufo-record-06-unexplained`)
+- The Paper Trail, Part 7: The 2026 Files and the Final Scorecard (`ufo-record-07-files-2026`)
+- The Paper Trail, Part 4: Congress and the Whistleblowers (`ufo-record-04-congress`)
 
 ## Rendered (24)
 - The Paper Trail, Part 2: The Blue Book Years (`ufo-record-02-blue-book`)
