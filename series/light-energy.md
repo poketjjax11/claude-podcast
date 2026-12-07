@@ -6,8 +6,8 @@ Thread: energy changes costume. Light becomes motion (heat), motion becomes ligh
 
 | Slug | Title | Status |
 |---|---|---|
-| light-energy-01-everything-glows | Light and Heat, Part 1: Everything Is Glowing | queued 2026-12-07 UTC |
-| light-energy-02-bulbs-and-sparks | Light and Heat, Part 2: Bulbs, Sparks, and Glowing Rocks | queued 2026-12-07 UTC |
+| light-energy-01-everything-glows | Light and Heat, Part 1: Everything Is Glowing | rendered (15:16) |
+| light-energy-02-bulbs-and-sparks | Light and Heat, Part 2: Bulbs, Sparks, and Glowing Rocks | rendered (17:37) |
 
 1. Photon energy = color; absorption needs a matching step (electron, vibration, rotation); glass, apple color, microwaves, CO2. After absorption: re-emission (fluorescence, phosphorescence) or heat (phonons). Thermal radiation, the Draper point (977°F), red to white, Planck and the ultraviolet catastrophe. Teases bulbs and sparks.
 2. Electron drift in wires, energy carried by fields, resistive heating. Incandescent bulbs (about 4,600°F, about 5% visible). Fluorescent and neon (line spectra, helium found in the sun). LEDs (band gap, why silicon can't, gallium nitride, 2014 Nobel, white = blue + phosphor). Flint and steel (burning iron, Hooke, pyrite, ferrocerium). Quartz triboluminescence (Ute rattles, wintergreen candy, tape X-rays). Candle flame as both buckets.
