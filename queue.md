@@ -1,18 +1,20 @@
 # Render queue
 
-Last run: 2026-12-07 11:48 UTC. Rendered 5 episode(s) using 9 request(s) and 1 cached part(s).
+Last run: 2026-12-23 18:29 UTC. Rendered 2 episode(s) using 5 request(s).
 
 ## Waiting (0)
 - nothing queued
 
-## Rendered (29)
-- The Paper Trail, Part 4: Congress and the Whistleblowers (`ufo-record-04-congress`)
-- The Paper Trail, Part 7: The 2026 Files and the Final Scorecard (`ufo-record-07-files-2026`)
+## Rendered (31)
+- Biography: Isaac Newton, the Last Magician (`bio-isaac-newton`)
+- Biography: Nikola Tesla, the Man and the Myth (`bio-nikola-tesla`)
 - The Paper Trail, Part 6: The Best Unexplained Cases (`ufo-record-06-unexplained`)
 - The Paper Trail, Part 5: When the Government Did Lie (`ufo-record-05-deception`)
+- The Paper Trail, Part 4: Congress and the Whistleblowers (`ufo-record-04-congress`)
+- The Paper Trail, Part 7: The 2026 Files and the Final Scorecard (`ufo-record-07-files-2026`)
 - The Paper Trail, Part 3: The Navy Videos (`ufo-record-03-navy-videos`)
-- The Paper Trail, Part 2: The Blue Book Years (`ufo-record-02-blue-book`)
 - The Paper Trail, Part 1: How to Grade a UFO Claim (`ufo-record-01-grading`)
+- The Paper Trail, Part 2: The Blue Book Years (`ufo-record-02-blue-book`)
 - Light and Heat, Part 2: Bulbs, Sparks, and Glowing Rocks (`light-energy-02-bulbs-and-sparks`)
 - Light and Heat, Part 1: Everything Is Glowing (`light-energy-01-everything-glows`)
 - Lost Worlds: Who Were the Phoenicians, Really? (`lost-civ-phoenicians`)

@@ -13,7 +13,27 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 07 Dec 2026 11:48:38 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 18:29:39 +0000</lastBuildDate>
+    <item>
+      <title>Biography: Isaac Newton, the Last Magician</title>
+      <description>Born on Christmas Day, he explained the Moon with an apple, then spent years on secret alchemy and hunted a counterfeiter to the gallows. The brilliant, difficult man behind gravity, and what's true about the legends.</description>
+      <itunes:summary>Born on Christmas Day, he explained the Moon with an apple, then spent years on secret alchemy and hunted a counterfeiter to the gallows. The brilliant, difficult man behind gravity, and what's true about the legends.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/bio-isaac-newton.mp3" length="10637442" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-bio-isaac-newton</guid>
+      <pubDate>Wed, 23 Dec 2026 18:29:36 +0000</pubDate>
+      <itunes:duration>0:14:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Biography: Nikola Tesla, the Man and the Myth</title>
+      <description>He helped electrify the world, then died nearly broke in a New York hotel. What Tesla really invented, how his motor works, what sank his wireless tower, and which of the famous legends hold up.</description>
+      <itunes:summary>He helped electrify the world, then died nearly broke in a New York hotel. What Tesla really invented, how his motor works, what sank his wireless tower, and which of the famous legends hold up.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/bio-nikola-tesla.mp3" length="10710797" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-bio-nikola-tesla</guid>
+      <pubDate>Wed, 23 Dec 2026 18:27:27 +0000</pubDate>
+      <itunes:duration>0:14:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>The Paper Trail, Part 4: Congress and the Whistleblowers</title>
       <description>The secret Pentagon program and where its money went, the 2021 intelligence report that could explain one case in 144, David Grusch's sworn crash-retrieval claims, and what the Pentagon's own historical investigation found when it chased them down.</description>
