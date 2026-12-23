@@ -1,0 +1,104 @@
+# title: Biography: Isaac Newton, the Last Magician
+# description: Born on Christmas Day, he explained the Moon with an apple, then spent years on secret alchemy and hunted a counterfeiter to the gallows. The brilliant, difficult man behind gravity, and what's true about the legends.
+# host: Veda
+# guest: Rami
+Host [quiet, matter of fact]: Sometime in the sixteen sixties, a young man in Cambridge picks up a bodkin, which is a kind of blunt needle. He slides it in beside his own eyeball, between the eye and the bone, as far back as he can reach. And then he presses.
+Guest [horrified]: Why? Why would anyone do that?
+Host [dry]: He wanted to know where color comes from. He saw circles, white and dark and colored, and he moved the needle around to see how they changed. And in his notebook, he drew a neat little diagram.
+Guest [uneasy, amused]: With labels, I assume.
+Host [amused]: With labels. That was Isaac Newton. And that's the thing to hold onto today. He wasn't a calm man in a wig who had a nice idea under a tree. He was one of the most intense people who ever lived.
+Guest [curious]: And if I remember right, he's a Christmas baby.
+Host [warm, storytelling]: Christmas Day, sixteen forty two. With an asterisk. England was still on the old calendar. On ours, it's January fourth. He's born in a farmhouse called Woolsthorpe, in Lincolnshire, early, and so small that nobody expected him to live. His father, also named Isaac, had died three months before.
+Guest [soft]: That's a hard start.
+Host [gentle]: It gets harder. When he's three, his mother marries a wealthy minister and moves to the next village. And she leaves Isaac behind, with his grandmother.
+Guest [quiet]: How long?
+Host [somber]: Until the stepfather died, about eight years later. And we know how Isaac felt about it, because at nineteen he wrote a list of his sins in a notebook. One of them is threatening to burn his mother and stepfather, and the house over them.
+Guest [taken aback]: He wrote that down?
+Host [measured]: In a list that also includes things like making pies on a Sunday night. |Oh, wow.| So, a lonely, angry, very precise kid. He builds things, like sundials and little windmills. His mother pulls him out of school to run the farm, and he's terrible at it.
+Guest [amused]: Let me guess. The sheep are wandering off and he's reading under a hedge.
+Host [warm]: More or less exactly that. An uncle and his schoolmaster talk her into sending him back to his studies, and in sixteen sixty one he goes to Cambridge. He keeps to himself. And then the plague arrives.
+Guest [recalling]: This is the famous part. Lockdown, he goes home, and he invents everything.
+Host [playful]: That's the legend. In sixteen sixty five the university shuts, he goes back to the farm, and in about eighteen months he comes up with calculus, the theory of color, and gravity.
+Guest [skeptical]: Which made a lot of us feel bad about our own lockdowns.
+Host [amused]: <laugh> Well, feel better. It's half true. He was twenty three, and he did make staggering progress. But his notebooks show he'd been deep in the best mathematics of the day before he ever left, and he was building on it. And the gravity part wasn't finished. Not even close. That took another twenty years.
+Guest [leading]: So what about the apple?
+Host [warm]: The apple is better than you'd think. It didn't hit him on the head. No early source says that. But the story comes from Newton himself. In the spring of seventeen twenty six, when he's an old man, he's having tea under some apple trees with a friend, William STEW-klee. And he says, this is just how I was sitting when the idea of gravity came to me. Stukeley wrote it down.
+Guest [probing]: But that's sixty years later.
+Host [honest]: Sixty years later, from a man who cared a great deal about his legacy. So, he probably did see an apple fall and wonder about it. Did it all click in that moment? No.
+Guest [curious]: Then what was the actual idea? Because everybody already knew that apples fall.
+Host [clear, building]: Everybody knew apples fall. The question was how far up that goes. An apple falls from a branch. It'd fall from a mountaintop. So does whatever is pulling it just stop somewhere? Or does it reach all the way to the Moon?
+Guest [playing along]: Well, the Moon isn't falling.
+Host [delighted]: That's the whole trick. It is.
+Guest [puzzled]: Okay, explain that, because it looks pretty stable to me.
+Host [warm, explaining]: Newton had a beautiful way to picture it. Put a cannon on top of an impossibly tall mountain, and forget about the air. Fire it sideways. The ball curves down and lands. Use more powder, and it lands farther away. |Okay.| But the Earth is round, so the ground is curving away underneath it.
+Guest [catching on]: So if you fire it fast enough...
+Host [building]: The ball falls, and the ground drops away just as quickly. In one second, a falling object drops about sixteen feet. And the Earth's surface curves down about sixteen feet every five miles. So if your cannonball goes five miles in a second, it never gets any closer to the ground.
+Guest [impressed]: It just keeps falling and missing.
+Host [confident]: Falling and missing, forever. That's what an orbit is. That's what the space station is doing right now. And it's what the Moon is doing.
+Guest [satisfied]: That's great. So the Moon's a cannonball. But can you prove it's the same force as the apple?
+Host [pleased]: You can, and it's lovely. The Moon is about sixty times farther from the center of the Earth than the apple is. Newton's idea was that gravity weakens with the square of the distance. Go sixty times farther, and it should be sixty times sixty weaker.
+Guest [calculating]: Thirty six hundred times weaker.
+Host [clear]: So the apple falls sixteen feet in its first second. The Moon should fall one thirty six hundredth of that. It comes out to about a twentieth of an inch. And when you work out how much the Moon's path really bends away from a straight line each second <short pause> it's about a twentieth of an inch.
+Guest [awed]: That gave me chills, honestly. From a fruit.
+Host [warm]: The same rule for the orchard and the sky. Before that, a lot of people thought the heavens ran on different laws from the ground. After Newton, there was one set of laws.
+Guest [practical]: So he publishes, and he's a hero.
+Host [deadpan]: He does not publish. He tells almost nobody.
+Guest [exasperated]: What? Why not?
+Host [candid]: Because he hated being criticized. In sixteen seventy two he'd put out a paper on light. He'd shown with prisms that white light is a mix of colors, and that the glass isn't adding them. It was brilliant. And Robert Hooke, a big name at the Royal Society, picked it apart. Newton was so stung that he pulled back from public debate altogether.
+Guest [amused]: So one bad review, and he's done.
+Host [dry]: And he never forgave it. You know the famous line about standing on the shoulders of giants? He wrote that in a letter to Hooke. Some people think it's a dig, because Hooke was short and had a bent back. Others think he was just being polite. We can't tell.
+Guest [amused]: With this guy, I'm leaning toward dig.
+Host [storytelling]: Then, in the summer of sixteen eighty four, a young astronomer comes to visit. Edmond Halley.
+Guest [recognizing]: As in the comet.
+Host [warm]: As in the comet. Halley had been arguing with Hooke and Christopher Wren, the architect, over a puzzle. If the Sun's pull weakens with the square of the distance, what shape would a planet's orbit be? Hooke said he had the answer but was keeping it to himself.
+Guest [laughing]: <chuckles> Sure he was.
+Host [playful]: So Halley asks Newton. And as the story was told later, Newton says straight away, an ellipse. A stretched circle. Halley says, how do you know? And Newton says, I've calculated it. Halley asks to see it, and Newton can't find the paper.
+Guest [incredulous]: He solved one of the biggest problems in science and lost it.
+Host [amused]: In a pile somewhere. But he promised to redo it. And that promise ate the next couple of years of his life. He barely stopped to eat. The result came out in sixteen eighty seven, and it's usually called the prin-KIP-ee-uh. The laws of motion, gravity, the tides, comets, the shape of the Earth, in one book.
+Guest [curious]: Who paid for it?
+Host [delighted]: So, this is wonderful. The Royal Society was supposed to. But they'd just spent their money on a lavish book called the History of Fishes, and it flopped.
+Guest [laughing]: No. The fish book.
+Host [warm]: The fish book. So Halley paid for the Principia out of his own pocket. And then the Society told him they couldn't afford his salary, and paid him in leftover copies of the fish book.
+Guest [amused]: That man deserves more than a comet.
+Host [serious]: He really does. And Hooke, meanwhile, said that Newton had taken the key idea from him. Hooke did have pieces of it, and he had written to Newton about it. He couldn't do the math. A generous person might have shared a little credit. Newton went through his drafts and took out mentions of Hooke.
+Guest [wincing]: Ouch. So was he just like that with everyone?
+Host [measured]: With rivals, yes. The worst was Leibniz, in Germany. Both men came up with calculus. Newton got there first, and as usual he sat on it. Leibniz got there on his own, and he published first. Historians today are comfortable saying it was independent. Newton called it theft.
+Guest [curious]: Did anyone settle it?
+Host [dry]: The Royal Society set up a committee to look into it, fair and square. It ruled for Newton. The president of the Royal Society at the time was Isaac Newton. |Oh no.| And it turned out he'd secretly written the conclusions himself.
+Guest [laughing]: <laugh> That is outrageous.
+Host [amused]: It's shameless. And funnily enough, the notation students use today is mostly Leibniz's.
+Guest [shifting]: Okay, you called this episode the last magician. Where's the magic?
+Host [lowering voice, intrigued]: In the boxes he left behind. When Newton died, there were piles of private papers, and an expert was brought in to see what could be published. A lot of them got a note saying they were not fit to be printed. They mostly stayed out of sight until nineteen thirty six, when the family sold them at auction. The economist John Maynard Keynes started buying them up and reading. And he was stunned.
+Guest [hooked]: What was in there?
+Host [building]: Alchemy. Recipes, furnace notes, coded symbols, year after year of it. By one estimate, about a tenth of everything he wrote privately. And there was even more theology than that. Keynes said Newton wasn't the first of the age of reason. He was, in his words, the last of the magicians.
+Guest [pushing back]: But is that fair? Was alchemy crazy at the time?
+Host [thoughtful]: Good push. Not really. Chemistry and alchemy hadn't properly split yet, and serious people did both. Newton was careful about it, too. He measured, he repeated, he took notes. I'd say he thought nature was a code, and that God had left clues everywhere, in metals, in the planets, in scripture. Physics was just the place where he cracked it.
+Guest [reflective]: Huh. So to him, it was all one project.
+Host [warm]: That's how a lot of historians see it. The religion was the dangerous part, though. He'd decided, in secret, that the Trinity was a mistake added to Christianity later on. In England, saying that out loud could have ended his career.
+Guest [amused, realizing]: Wait. What was his college called?
+Host [deadpan]: Trinity College.
+Guest [laughing]: <laugh> You're kidding.
+Host [warm]: His job was supposed to require becoming a priest, and he got a special exemption from the king. He kept his real beliefs to a few trusted friends for the rest of his life.
+Guest [concerned]: That sounds lonely. All of it does.
+Host [gentle]: In sixteen ninety three he broke down. He stopped sleeping, and he sent wild, accusing letters to his friends. He told John Locke he'd believed Locke was trying to tangle him up with women. Then he apologized. People have blamed mercury from the alchemy, and his hair did test high for it much later. But it could also have been exhaustion, or a friendship that had just ended. We don't know.
+Guest [curious]: Does he recover?
+Host [brightening]: He does, and he gets a completely new career. In sixteen ninety six he moves to London to help run the Royal Mint.
+Guest [puzzled]: The place that makes the coins? Why?
+Host [explaining]: It was meant to be a cushy reward. Collect the salary, don't do much. But England's money was a disaster. Coins were being clipped around the edges and faked, and the whole country's silver was being melted down and made again. Newton took it completely seriously. And part of the job was catching counterfeiters.
+Guest [thrilled]: Isaac Newton, detective.
+Host [storytelling]: Truly. He ran informants. He took down testimony from crooks and their wives. And he had a nemesis, a con man named William CHAL-uh-ner, who'd gotten rich making fake coins. Chaloner was so bold that he told Parliament the Mint was badly run, and offered to come in and fix it.
+Guest [impressed]: He tried to get hired by the Mint. As a counterfeiter.
+Host [dry]: With Newton in the building. It was not a wise choice of enemy. Newton spent well over a year building the case, witness by witness. Chaloner was convicted, and he wrote Newton a desperate letter begging for mercy. There's no sign that Newton stepped in. In March of sixteen ninety nine, Chaloner was hanged.
+Guest [quiet]: That's cold.
+Host [honest]: It was the law of the time, but yes. He was relentless. The same thing that made him stay with a math problem for twenty years made him terrifying to cross.
+Guest [lighter]: Please tell me he was at least bad at something.
+Host [amused]: The stock market. In seventeen twenty, he owned shares in the South Sea Company. The price soared, and he sold at a nice profit. Then it kept going up, and he couldn't stand it. He bought back in near the top.
+Guest [groaning]: Oh, I know that feeling.
+Host [warm]: And it crashed. The mathematician Andrew Odlyzko dug through the old records and found the story mostly holds up. Estimates of the loss run from ten to twenty thousand pounds, a fortune then. There's a famous line where he says he could calculate the motions of the stars, but not the madness of people. It's a great line. There's no solid proof he said it.
+Guest [amused]: He was still rich, though?
+Host [confirming]: Still rich. He'd been knighted, he ran the Royal Society, and when he died in seventeen twenty seven, at eighty four, he was buried in Westminster Abbey like a statesman. He never married. And there are only a couple of records of him ever laughing. One was when somebody asked him what use there was in studying geometry.
+Guest [amused]: That's the one that got him.
+Host [warm]: That was the big joke.
+Guest [thoughtful, summing up]: So let me put it together. The apple was real, probably, but not on the head. The plague year was a start, not the finish. Halley dragged the big book out of him and paid for it, because of fish. He was petty, secretive, maybe a bit frightening. And he looked at a falling apple and the Moon, and saw they were doing the same thing.
+Host [soft]: That's him. And Einstein later found a deeper picture of gravity, but Newton's version is still good enough to fly a spacecraft to the Moon. So tonight, if it's clear, go and look up. It isn't hanging there. It's falling, about a twentieth of an inch every second. <short pause> And it keeps missing.
+Guest [warm]: I'm never going to see it the same way. Thanks for listening.
