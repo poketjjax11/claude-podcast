@@ -1,0 +1,98 @@
+# title: Biography: Nikola Tesla, the Man and the Myth
+# description: He helped electrify the world, then died nearly broke in a New York hotel. What Tesla really invented, how his motor works, what sank his wireless tower, and which of the famous legends hold up.
+# host: Veda
+# guest: Rami
+Host [quiet, storytelling]: January, nineteen forty three. A government scientist is standing in a hotel vault in Manhattan, looking at a package wrapped in brown paper. Inside, according to a note from the man who left it there, is a working death ray. And if you open it the wrong way, it explodes.
+Guest [wary]: And he opens it?
+Host [dry]: The hotel staff clear out. He's alone with it. And he takes out his pocket knife and cuts the string.
+Guest [impatient, amused]: You can't stop there.
+Host [playful]: I'm going to, for about ten minutes. Because the man who left that package had just died a few blocks away, on the thirty third floor of the Hotel New Yorker. He was eighty six and close to broke. And by then, most of the country ran on the kind of electricity he'd helped make practical.
+Guest [warm]: Nikola Tesla.
+Host [warm]: Nikola Tesla. Today, the man and the myth. With Tesla you really have to separate the two, because the legends are everywhere, and he started some of them himself.
+Guest [curious]: Okay. Begin at the beginning.
+Host [warm, storytelling]: July of eighteen fifty six, in a village called SMEEL-yahn, in what's now Croatia. The family was Serbian. His father was an Orthodox priest. His mother never had formal schooling, and the family story is that he was born around midnight in a lightning storm.
+Guest [skeptical]: Of course he was.
+Host [amused]: <chuckles> I know. File that one under "nice if true." What's more solid is that he had a brilliant older brother, Dane, who died in an accident when Nikola was about five. And Tesla grew up with an unusual mind. He memorized whole books. He said he could build a machine in his head, run it, and look for the parts that were wearing out.
+Guest [curious]: So, a star student?
+Host [candid]: At first. He went to engineering school in Graz, in Austria, and left without a degree. But something happened there that set up his whole life. A professor showed the class a direct current motor, and it was throwing sparks.
+Guest [curious]: Sparks from where?
+Host [clear, explaining]: From the brushes. In a motor like that, you have to keep flipping the direction of the current in the spinning part, or it stops turning. So there are little metal contacts rubbing against it as it spins. They spark, and they wear out. Tesla looked at that and thought, there has to be a way to get rid of them.
+Guest [following]: A motor where nothing electrical touches the spinning part.
+Host [pleased]: Right. And that sounds impossible. How do you push something without touching it? He chewed on it for years. Then in eighteen eighty two, in Budapest, he's recovering from a breakdown, walking in a park with a friend at sunset, reciting Goethe from memory. And by his own account, the answer arrives all at once. He grabs a stick and draws it in the dirt.
+Guest [eager]: So what did he draw? Explain it to me like I'm in the park.
+Host [warm, building]: Picture a stadium crowd doing the wave. Nobody leaves their seat. People just stand up and sit down, slightly out of step with their neighbors. |Right.| But what you see is a shape racing around the stadium.
+Guest [catching on]: The wave moves, but the people don't.
+Host [building]: Now swap the people for electromagnets, arranged in a ring. Alternating current makes each magnet rise and fall in strength, over and over. If you feed them currents that are slightly out of step, the magnetism sweeps around the ring. The magnets are bolted down. The magnetic field spins.
+Guest [following]: And you put something in the middle.
+Host [clear]: You put a hunk of metal in the middle. The sweeping field creates electric currents inside the metal, without touching it. Those currents make the metal magnetic too, so it gets dragged along, chasing the field. That's an induction motor. No brushes, no sparks, almost nothing to wear out.
+Guest [impressed]: And that's still around?
+Host [confident]: Everywhere. Fans, pumps, factory machinery. The early Model S, from the car company with his name on it, used an induction motor.
+Guest [skeptical]: So he did invent that one. Clean credit?
+Host [measured]: Mostly clean. An Italian physicist, Galileo Ferraris, came up with a similar motor independently, and he published in the spring of eighteen eighty eight, right around when Tesla's patents came out. And the three phase system that power grids settled on owes a lot to other engineers in Europe. Tesla also didn't invent alternating current itself, or the transformer.
+Guest [summing up]: So not a lone wizard. One of several people closing in on the same thing, and he got the key patents.
+Host [warm]: And he saw the entire system, which matters. But first he had to get to America. He lands in New York in June of eighteen eighty four, with four cents in his pocket, if you believe the usual telling, and goes to work for Thomas Edison's company.
+Guest [knowing]: Here it comes. The big feud.
+Host [playful]: You know the story, then.
+Guest [storytelling]: Sure. Edison promises him fifty thousand dollars to fix his machines. Tesla does it. Edison laughs and says, you don't understand American humor. Tesla storms out, and they're enemies for life.
+Host [dry]: That's the one. Now here's what Tesla himself wrote, in his autobiography. The offer came from the manager of the works. |Huh.| Not Edison. Later versions swapped in the famous name. And fifty thousand dollars was a wild amount of money, more than the company likely had lying around. If anybody said it, it could well have been a joke.
+Guest [surprised]: So the most famous scene in the story might not have Edison in it.
+Host [confident]: Exactly. Tesla worked there about six months. And his notebook has a farewell, scrawled across the page, saying goodbye to the Edison Machine Works. So he wasn't happy. But the historian Bernard Carlson, who wrote one of the most careful biographies, thinks the hatred is overblown. There's even a story of Tesla giving a lecture, spotting Edison trying to sneak in at the back, and leading the crowd in a standing ovation for him.
+Guest [amused]: That's a terrible feud.
+Host [amused]: <laugh> Really poor feuding. The War of the Currents was real, but it was mainly a business fight, Edison's companies against George Westinghouse.
+Guest [curious]: Okay, so he quits Edison. Then what?
+Host [somber]: Then he nearly disappears. His first company's backers push him out, and he loses control of his own patents. For a while in eighteen eighty six he's digging ditches for two dollars a day.
+Guest [taken aback]: The inventor of the induction motor is digging ditches.
+Host [warm]: With the motor in his head. Then two investors take a chance on him and set him up in a small lab in Manhattan. The patents come through, he gives a landmark lecture, and in July of eighteen eighty eight, Westinghouse makes a deal. Sixty thousand dollars in cash and stock, plus two dollars and fifty cents for every horsepower of motor sold.
+Guest [calculating]: Per horsepower. If those motors end up in every factory on Earth, that's a ridiculous amount of money.
+Host [serious]: It could have been. Which brings us to legend number two. In eighteen ninety one, Westinghouse was in trouble with his lenders. He went to Tesla and said, this royalty could cost me the company. And the movie version is that Tesla rips the contract to pieces, out of friendship, and throws away billions.
+Guest [skeptical]: And the real version?
+Host [measured]: The heart of it is true. He did give up the royalty. The ripping is the shaky part. And there was a hard practical side. If Westinghouse lost the company, Tesla would be dealing with the bankers instead. A few years later, Westinghouse bought the patents outright for two hundred and sixteen thousand dollars, which was a fortune at the time.
+Guest [thoughtful]: So it was generous, but it wasn't insane.
+Host [warm]: That's fair. And look what followed. In eighteen ninety three, Westinghouse lights up the Chicago World's Fair with alternating current. Then Niagara Falls gets harnessed, and power starts flowing to Buffalo. This is the peak. Tesla is famous. He's having Mark Twain over to the lab.
+Guest [delighted]: Twain? Really?
+Host [amused]: They were friends. The way the story's told, Tesla had a platform that vibrated, and Twain loved standing on it. Tesla told him to get off. Twain refused. And after about a minute and a half, Twain discovered that the vibration had a strong effect on the bowels.
+Guest [laughing]: <laugh> No.
+Host [deadpan]: He left the platform at speed.
+Guest [amused]: Even if it's half true, that's the best thing in this episode.
+Host [warm]: In those same years he builds the Tesla coil, which makes those huge crackling purple sparks. And in eighteen ninety eight, at Madison Square Garden, he shows off a little boat steered by radio. No wires. He tried to interest the military, and they mostly shrugged.
+Guest [impressed]: He's basically showing them a drone.
+Host [agreeing]: A drone boat, before the airplane existed. |Wow.| And then he gets to the idea that ruins him. What if you could send power itself without wires? Not just signals. Electricity, through the Earth, to anywhere.
+Guest [curious]: Did he have a reason to think that would work?
+Host [storytelling]: He thought so. In eighteen ninety nine he goes to Colorado Springs and builds a giant coil in a wooden lab on the prairie. He makes artificial lightning. The reports claim bolts over a hundred feet long, and they say he knocked out the local power company's generator.
+Guest [recalling]: Is that the famous photo? Him sitting in a chair, calmly reading, with lightning exploding around him?
+Host [dry]: That's a double exposure. The lightning and Tesla were photographed separately. Anybody sitting there for real would have been cooked.
+Guest [impressed]: So he understood publicity.
+Host [thoughtful]: Very well. And that's a theme. He'd announce the dream long before he had the proof. In Colorado he also picked up some rhythmic signals and suggested they might be coming from another planet. Nobody knows for sure what he heard.
+Guest [leading]: So who pays for wireless power?
+Host [serious]: J. P. Morgan, except that isn't quite what Morgan thought he was buying. In nineteen oh one he puts up a hundred and fifty thousand dollars for a station that would send messages across the Atlantic. Tesla takes the money and starts on a tower at a place called Wardenclyffe, on Long Island. It ends up a hundred and eighty seven feet tall, with a giant dome on top.
+Guest [sensing trouble]: And then somebody beats him to it.
+Host [confirming]: That December, Guglielmo Marconi gets a signal across the ocean, the letter S, with much simpler equipment. So now Tesla goes back to Morgan and says, I need more money, and by the way, the real plan is bigger. It's power for the whole world.
+Guest [wincing]: Ooh. That's a rough pitch meeting.
+Host [candid]: Morgan says no. Tesla keeps writing him, and Morgan keeps saying no. The work stops around nineteen oh five, and in nineteen seventeen the tower is torn down for scrap to help cover his debts.
+Guest [pushing back]: But the version I've heard is that Morgan killed it because you can't put a meter on free energy.
+Host [measured]: That's legend number three, and it's the one I'd most like to retire. First, it was never free energy. The tower needed a power plant feeding it, like anything else. It was about delivering electricity, not creating it. Second, the ordinary explanation covers everything. Morgan paid for a telegraph station, a rival did it cheaper, and Tesla kept changing the project.
+Guest [direct]: And would it have worked?
+Host [honest]: Almost certainly not the way he imagined. The mainstream view is that the energy would mostly spread out and be lost. There's no record of him ever sending real power over a long distance. But the smaller version of the idea is real. The wireless pad that charges your phone moves power between coils through a magnetic field. It just works over a fraction of an inch.
+Guest [thoughtful]: So he was right about wireless, just wrong about the scale.
+Host [soft]: And he couldn't let it go. After that comes a very long, slow fade. He's living in hotels and moving on when the bills pile up. In nineteen sixteen the electrical engineers gave him their top honor, which was called, unfortunately, the Edison Medal.
+Guest [groaning, amused]: Oh, come on.
+Host [amused]: <chuckles> You can't make it up. And he got attached to the pigeons. He fed them, he brought sick ones back to his room, and he spent something like two thousand dollars nursing one white pigeon with a broken wing and leg.
+Guest [gentle]: That's sad, and also kind of lovely.
+Host [honest]: It's both. He was also wrong about a lot by then. He dismissed Einstein's physics, and he spoke up for eugenics, which was popular at the time and ugly then too. He wasn't a saint who'd been robbed. He was a person.
+Guest [curious]: Did anybody look after him?
+Host [warm]: Quietly, yes. From nineteen thirty four, the Westinghouse company paid his rent, plus a hundred and twenty five dollars a month. And around the same time he starts telling reporters he's invented a beam that can knock airplanes out of the sky from two hundred and fifty miles away.
+Guest [excited]: The death ray. Okay. We're back in the vault.
+Host [building suspense]: We're back in the vault. It's the middle of a world war, Tesla has just died, and the government wants to know if any of this is real. So they've sent an electrical engineer from M I T named John Trump. And yes, he was the uncle of Donald Trump.
+Guest [surprised]: Huh. I did not see that coming.
+Host [quiet, suspenseful]: He's alone. He cuts the string and takes off the brown paper. Underneath is a handsome wooden chest, bound in brass. He opens it, and inside <short pause> is a resistance box.
+Guest [blank]: Which is a what?
+Host [deadpan]: It's a piece of test equipment. You use it when you're measuring electrical resistance. Every electrical lab had one.
+Guest [amused]: So the death ray was basically part of an old multimeter.
+Host [warm]: Pretty much. Trump went through the papers that were in Tesla's possession and called them mostly speculative, philosophical, and promotional. No working weapon. People still argue about missing files, and the government did haul off truckloads of his things, so you can see why the rumors stuck. But nothing has ever turned up showing the ray was real.
+Guest [thoughtful]: So why did the myth get so big? Plenty of inventors died broke.
+Host [thoughtful]: I think because the true story is already so close to a legend. A lone immigrant with a machine in his head. A rich banker. A tower that gets torn down. It's missing a villain, so people put Edison or Morgan in that spot.
+Guest [reflective]: When really the villain was partly him.
+Host [gentle]: Partly him. He was wonderful at the leap and bad at the follow through. One last piece of radio history, too. A few months after he died, the Supreme Court threw out key claims in one of Marconi's patents, partly because Tesla and others had gotten there first. It didn't declare Tesla the inventor of radio, which you'll see online. But it did say his earlier work counted.
+Guest [wrapping up]: Okay, let me try the scorecard. He really did invent a brushless motor that still runs the world, though others were close. Edison probably never made that famous promise. He did give up a fortune in royalties, minus the dramatic ripping. The tower was real, the free energy wasn't. And the death ray was a box of old lab gear.
+Host [warm]: Perfect. And here's one to keep. In nineteen sixty, scientists named the unit of magnetic strength after him. So the next time somebody you know gets an M R I, ask how strong the magnet is. The answer will be something like one and a half, or three. <short pause> Tesla.
+Guest [warm]: That's a better monument than a death ray. Thanks for listening.
