@@ -13,7 +13,17 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 23 Dec 2026 18:29:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:38:10 +0000</lastBuildDate>
+    <item>
+      <title>Biography: Max Planck, the Reluctant Revolutionary</title>
+      <description>A cautious, piano-playing conservative started the quantum revolution, then spent years trying to tame it. How Max Planck really found the quantum, what he lost, and the hard choice he made when Hitler came to power.</description>
+      <itunes:summary>A cautious, piano-playing conservative started the quantum revolution, then spent years trying to tame it. How Max Planck really found the quantum, what he lost, and the hard choice he made when Hitler came to power.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/bio-max-planck.mp3" length="10092326" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-bio-max-planck</guid>
+      <pubDate>Mon, 28 Dec 2026 20:38:08 +0000</pubDate>
+      <itunes:duration>0:14:01</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Biography: Isaac Newton, the Last Magician</title>
       <description>Born on Christmas Day, he explained the Moon with an apple, then spent years on secret alchemy and hunted a counterfeiter to the gallows. The brilliant, difficult man behind gravity, and what's true about the legends.</description>

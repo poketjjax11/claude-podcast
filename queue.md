@@ -1,11 +1,12 @@
 # Render queue
 
-Last run: 2026-12-23 18:29 UTC. Rendered 2 episode(s) using 5 request(s).
+Last run: 2026-12-28 20:38 UTC. Rendered 1 episode(s) using 2 request(s).
 
 ## Waiting (0)
 - nothing queued
 
-## Rendered (31)
+## Rendered (32)
+- Biography: Max Planck, the Reluctant Revolutionary (`bio-max-planck`)
 - Biography: Isaac Newton, the Last Magician (`bio-isaac-newton`)
 - Biography: Nikola Tesla, the Man and the Myth (`bio-nikola-tesla`)
 - The Paper Trail, Part 6: The Best Unexplained Cases (`ufo-record-06-unexplained`)
