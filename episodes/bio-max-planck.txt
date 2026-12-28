@@ -1,0 +1,102 @@
+# title: Biography: Max Planck, the Reluctant Revolutionary
+# description: A cautious, piano-playing conservative started the quantum revolution, then spent years trying to tame it. How Max Planck really found the quantum, what he lost, and the hard choice he made when Hitler came to power.
+# host: Veda
+# guest: Rami
+Host [quiet, storytelling]: Autumn, nineteen hundred. A father takes his seven year old son for a walk in the woods outside Berlin. And the way the family told it, he says he's just made a discovery as important as Newton's.
+Guest [amused]: That's quite a thing to tell a seven year old.
+Host [warm]: And it's out of character, because this is one of the most cautious men in Germany. He's forty two, a professor, a believer in duty and order. His name is Max Planck, and he's just set off the quantum revolution.
+Guest [curious]: So he knew. Right away.
+Host [measured]: He knew he'd found something. I don't think he knew what. He spent years trying to put it back in the box. <short pause> And that little boy, Erwin, stays in this story right to the end. So hold onto him.
+Guest [settling in]: Okay. Start me at the beginning.
+Host [storytelling]: Eighteen fifty eight, in Kiel, up on the Baltic coast. His father is a law professor. It's a family of duty, church, and paperwork. When he's about nine, they move to Munich. He's a good student, never quite the top of the class. What he's really gifted at is music.
+Guest [interested]: Oh, really?
+Host [warm]: Perfect pitch. He played piano and organ beautifully. And for a while, music was a real option. But he'd fallen for something else. The idea that there are laws out there that hold no matter who you are or what you believe. He wanted the absolute.
+Guest [curious]: So, physics.
+Host [amused]: So he goes to see a physics professor in Munich, Philipp von YAW-lee, and asks what his prospects are. And Jolly tells him, more or less, that the field is nearly finished. Maybe there's a speck of dust to tidy up in a corner somewhere.
+Guest [laughing]: <laugh> That has to be made up.
+Host [dry]: You'd think. The snappy version you see online, about just filling in a few holes, is a modern paraphrase. But the conversation itself comes from Planck. He told the story in a lecture in nineteen twenty four.
+Guest [delighted]: And he went into it anyway.
+Host [amused]: He did, and nobody noticed. At twenty one, he writes his thesis on the second law of thermodynamics. That's the rule that heat runs from hot to cold and never back by itself. Your coffee cools down. It doesn't warm itself up. And he looks back later and says the impact of that thesis was zero.
+Guest [sympathetic]: Zero?
+Host [dry]: One of his famous professors, he figured, probably never read it. Another read it and disagreed. And his hero, the man whose work inspired it, didn't answer his letters.
+Guest [wincing]: Ouch.
+Host [warm]: It fed into his most famous observation. A new scientific truth doesn't win by convincing its opponents. It wins because the opponents eventually die.
+Guest [amused]: People still quote that one.
+Host [explaining]: They do. But he kept going. Five years in Munich with no salary, living with his parents. Then a job in Kiel, marriage to a banker's daughter named Marie, and in eighteen eighty nine, Berlin. Four children. Concerts in the living room. And a problem he can't leave alone.
+Guest [curious]: The glow. We talked about this in the Light and Heat episodes, right? Hot things glow.
+Host [approving]: That's the one, and everyone wanted the formula. Heat up an oven, and the color of the light inside depends only on the temperature. Not on what the oven's made of.
+Guest [connecting]: Oh. So that's his absolute.
+Host [warm]: That's exactly why he wanted it. |Mm-hmm.| And by the late eighteen nineties, there was a formula that seemed to work. It came from a physicist called VEEN, Wilhelm Wien. Planck spent years trying to prove it had to be true. And then the experimenters in Berlin kept measuring, further out into the infrared, and it started to miss.
+Guest [wincing]: After all that.
+Host [building]: So. Sunday, October seventh, nineteen hundred. One of those experimenters, Heinrich Rubens, comes over to visit with his wife. And he tells Planck what the newest numbers are doing at those long wavelengths. The guests leave. Planck sits down. And that same evening, he finds a formula that bends the right way at both ends.
+Guest [impressed]: In one evening.
+Host [amused]: The story goes that he put it on a postcard to Rubens that night. And when they checked it against the data, it fit.
+Guest [pushing back]: But fitting a curve isn't the same as understanding it.
+Host [serious]: No, and he knew it. He'd made a very good guess. So he spent weeks trying to find out why it was right. And in the end he had to borrow a method from Ludwig Boltzmann, who treated heat as a game of odds, of counting up possibilities. Planck had never liked that approach.
+Guest [curious]: Why not?
+Host [explaining]: To Planck, the second law was iron. Heat never flows backward. To Boltzmann, it was only overwhelmingly unlikely. |Hm.| But he was stuck, so he did the counting. And to count, he had to chop the energy into little equal pieces. December fourteenth, nineteen hundred, he presents it to the German Physical Society. That's often called the birthday of quantum physics.
+Guest [thoughtful]: And how did he feel about it?
+Host [quiet]: He later called it an act of desperation.
+Guest [checking]: Now, the way I always heard it, physics was in crisis. The old theory said ovens should blast out endless ultraviolet. And Planck rode in and saved it.
+Host [direct]: The ultraviolet catastrophe. And that's the myth. The old theory, pushed all the way, really does go haywire. That part's true, and it's what we explained last time. But it isn't what drove Planck. Lord Rayleigh had only published a first hint of it that June, and it played no real part in Planck's thinking. The full version came about five years later. And nobody called it a catastrophe until nineteen eleven.
+Guest [surprised]: So he solved the crisis before anybody had the crisis.
+Host [amused]: <chuckles> Pretty much.
+Guest [curious]: Okay, so when he chopped up the energy, did he think it was really in pieces?
+Host [thoughtful]: That's the big argument. The historian Thomas Kuhn said no. He argued that Planck didn't mean real jumps at all, and that the true quantum idea comes later, with Einstein. Others say the evidence cuts both ways. What we do know is that Planck called it a purely formal assumption, and that he didn't make a fuss about it. For about five years, he published nothing more on it.
+Guest [laughing]: He invents the quantum and then goes quiet.
+Host [warm]: He does. Then in nineteen oh five, a clerk at the Swiss patent office says, no, take it seriously. Light itself comes in packets.
+Guest [recognizing]: Einstein. And Planck must have been thrilled.
+Host [dry]: He thought it went too far.
+Guest [incredulous]: It was his idea!
+Host [amused]: I know. And he was one of the first big names to back Einstein on relativity. But the light packets, no. In nineteen thirteen, he helped write the recommendation to bring Einstein to Berlin. It's glowing. And then there's a line saying he may sometimes have missed the target, as with his light quanta, but that shouldn't be held against him.
+Guest [delighted]: That's the idea behind Einstein's Nobel Prize.
+Host [amused]: The very one. But Planck did come around on his own constant. By about nineteen oh eight, he accepted that something in nature really doesn't come any smaller. In nineteen eleven, he said the quantum idea would never vanish from the world. And he won the Nobel Prize for nineteen eighteen.
+Guest [warm]: And the two of them got along?
+Host [fond]: Close friends. Einstein would come over with his violin, and Planck would sit down at the piano.
+Guest [softly]: I love that.
+Host [gentle]: I wish I could leave it there. <short pause> But by the time of that Nobel Prize, his family was coming apart. Marie, his wife, had died in nineteen oh nine. He married again, to her niece, Marga, and they had a son. Then came the First World War. His oldest boy, Karl, was killed in nineteen sixteen, at Verdun.
+Guest [quiet]: Oh, no.
+Host [soft]: He had twin daughters, Grete and Emma. Grete died in nineteen seventeen, having her first baby. The baby lived. In time, Emma married her sister's widower. And in nineteen nineteen, she died the same way.
+Guest [stunned]: <breath> Both of them.
+Host [soft]: So of his first four children, one was left. Erwin.
+Guest [quiet]: The boy from the walk.
+Host [gentle]: He became his father's closest friend. And Planck coped the way he always had. He worked. By nineteen thirty he was head of the Kaiser Wilhelm Society, the most important research organization in Germany. And then it's nineteen thirty three.
+Guest [grave]: Hitler.
+Host [serious]: By April, there's a law pushing Jewish people out of public jobs, and that includes scientists. Einstein is already abroad, and he never comes back. Planck is seventy five.
+Guest [curious]: What did he do?
+Host [measured]: In May, he went to see Hitler in person. He tried to speak up for Fritz Haber, a Nobel winning chemist who was born Jewish, and who'd just resigned rather than fire his Jewish staff. Now, what we know of that conversation comes mostly from Planck, and it was published in nineteen forty seven, so historians handle it carefully. He says he argued that driving out valuable Jewish scientists would hurt Germany, and that Hitler wouldn't hear it. Hitler flew into a rage. Planck could only leave.
+Guest [uncomfortable]: Valuable ones. That word's doing a lot.
+Host [honest]: It is, and people have criticized him for it. Maybe it was a tactic, the only argument he thought might land. But he was asking for exceptions. He wasn't condemning the policy. And it failed anyway. His society let go of a hundred and twenty six people. Four of the scientists forced out were later murdered in the camps.
+Guest [heavy]: And he stayed on as president.
+Host [measured]: Until nineteen thirty seven. He despised the regime. He never joined the party. He thought that if he hung on, he could keep something alive for afterward. And hanging on meant going along. A physicist who was in the room remembered Planck having to give the Hitler salute at a ceremony. He raised his hand halfway, and let it drop. He tried again. The third time, it went up, and he said the words.
+Guest [quiet]: That's hard to picture. <short pause> Did he ever actually push back?
+Host [warmer]: At least once, out in the open. Haber died in exile in nineteen thirty four. A year later, Planck organized a memorial for him in Berlin. The government called Planck in. It banned every professor and civil servant from attending. He held it anyway, and the hall wasn't empty. A lot of the men who'd been forbidden to come had sent their wives.
+Guest [moved]: That's something.
+Host [honest]: It's something. The historian John Heilbron called his book about Planck The Dilemmas of an Upright Man, and I think dilemmas is the right word. You can say he sheltered what he could. You can also say his good name helped a terrible government look respectable. I think both are true.
+Guest [thoughtful]: And his friendship with Einstein?
+Host [soft]: It didn't survive. No more duets.
+Guest [bracing]: And Erwin?
+Host [quiet]: He'd been a senior official in the government. He quit when Hitler came in. And he joined a circle of people quietly drafting a new constitution, for a Germany after the Nazis. In July of nineteen forty four, a bomb went off at Hitler's headquarters, and Hitler survived. Three days later, Erwin was arrested.
+Guest [softly]: Oh, Max.
+Host [gentle]: By then his house in Berlin had been bombed, and nearly all his papers were gone. In October, Erwin was sentenced to death. And Planck wrote to Hitler. He asked for his son's life, as Germany's thanks for his own life's work.
+Guest [barely audible]: Did he get an answer?
+Host [quiet]: No. Erwin was hanged on January twenty third, nineteen forty five. The war in Europe had less than four months left.
+Guest [heavy]: <sigh> How do you keep going after that?
+Host [soft]: I don't know. He was eighty six. He and Marga were in a small town on the Elbe River, and that spring the front line reached them. They hid in the woods and slept in barns. His back was so bad that he cried out when he moved. And in May, a jeep came bouncing up the road.
+Guest [hopeful]: Who was it?
+Host [storytelling]: An astronomer. Gerard KY-per, Dutch born, working for the Americans. If you've heard of the Kuiper Belt, out past Neptune, that's him.
+Guest [surprised]: No way.
+Host [warm]: He'd heard Planck was stranded in territory the Soviets were about to take. So he drove in and got them out, to GUR-ting-en, in the west. And by that summer, at eighty seven, Planck agreed to run the Kaiser Wilhelm Society again, just to keep it alive. The Allies wanted the Kaiser's name gone. So it got a new one.
+Guest [realizing]: The Max Planck Society. The ancient DNA people.
+Host [amused]: That's them. There's one more scene I love. Summer of nineteen forty six, London. The Royal Society throws a birthday party for Isaac Newton. Three hundred years, delayed by the war. They invite exactly one German. And when the old man walks in, the room gives him a long, long ovation.
+Guest [putting it together]: Newton. The walk in the woods.
+Host [soft]: His widow remembered him looking through a book with one of his sons, about Galileo and Kepler and Newton. And he said, one day, I'll be in a book like this.
+Guest [warm]: And he was right.
+Host [warm]: He was. He died the next year, in October of nineteen forty seven. And he left behind that number. Planck's constant. It sets the size of the smallest step nature takes. In everyday units it's a decimal point, then thirty three zeros, then a six. That's why your world looks smooth.
+Guest [curious]: Does anybody actually use it for anything?
+Host [bright]: It's how we define weight. The kilogram used to be a lump of metal in a vault outside Paris. And very slightly, it was drifting. So in May of twenty nineteen, they retired it. Now the kilogram is defined by Planck's constant. And the pound is defined from the kilogram.
+Guest [delighted]: So my bathroom scale runs on Max Planck.
+Host [amused]: In the end, yes. And here's the part he'd have liked best. Back in eighteen ninety nine, he'd pointed out that you could build a whole system of measurement from constants like that. He said it would hold for all times and all cultures. Even for beings that weren't human.
+Guest [thoughtful, summing up]: So he goes looking for something absolute. Something that doesn't care about people at all. And he finds it, in one evening, and it breaks the physics he loved. Then history takes nearly everything else. And the number's still there.
+Host [soft]: The number's still there. Same as it was on that walk.
+Guest [quiet, warm]: I'm going to think about that the next time I weigh the flour. Thanks for listening.
