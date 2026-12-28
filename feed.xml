@@ -13,7 +13,17 @@
     <itunes:category text="Science"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 28 Dec 2026 20:38:10 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:48:31 +0000</lastBuildDate>
+    <item>
+      <title>Lost Worlds: Çatalhöyük, the Town Without Streets</title>
+      <description>Nine thousand years ago in Turkey, farming families lived wall to wall, came home through the roof, and buried their dead under the floor. Who was in charge? A goddess theory, a forgery scandal, and a new DNA study.</description>
+      <itunes:summary>Nine thousand years ago in Turkey, farming families lived wall to wall, came home through the roof, and buried their dead under the floor. Who was in charge? A goddess theory, a forgery scandal, and a new DNA study.</itunes:summary>
+      <enclosure url="https://poketjjax11.github.io/claude-podcast/audio/lost-civ-catalhoyuk.mp3" length="8911176" type="audio/mpeg"/>
+      <guid isPermaLink="false">claude-podcast-lost-civ-catalhoyuk</guid>
+      <pubDate>Mon, 28 Dec 2026 20:48:28 +0000</pubDate>
+      <itunes:duration>0:12:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Biography: Max Planck, the Reluctant Revolutionary</title>
       <description>A cautious, piano-playing conservative started the quantum revolution, then spent years trying to tame it. How Max Planck really found the quantum, what he lost, and the hard choice he made when Hitler came to power.</description>

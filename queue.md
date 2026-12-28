@@ -1,11 +1,12 @@
 # Render queue
 
-Last run: 2026-12-28 20:38 UTC. Rendered 1 episode(s) using 2 request(s).
+Last run: 2026-12-28 20:48 UTC. Rendered 1 episode(s) using 3 request(s).
 
 ## Waiting (0)
 - nothing queued
 
-## Rendered (32)
+## Rendered (33)
+- Lost Worlds: Çatalhöyük, the Town Without Streets (`lost-civ-catalhoyuk`)
 - Biography: Max Planck, the Reluctant Revolutionary (`bio-max-planck`)
 - Biography: Isaac Newton, the Last Magician (`bio-isaac-newton`)
 - Biography: Nikola Tesla, the Man and the Myth (`bio-nikola-tesla`)
